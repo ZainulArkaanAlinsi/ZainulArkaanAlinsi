@@ -10,11 +10,11 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=c27a0f6f0a" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=06db6bdb05" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=674cd9ef58" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=f5c15cb024" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=0804c8c723" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=1e8acdaacb" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
@@ -22,34 +22,34 @@
 <tr>
 <td width="50%" valign="top">
 <sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf"><b>Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]</b></a>
+<a href="https://arclikes.com"><b>A curated selection of Arc-inspired browsers</b></a>
 <br><br>
-25 points and 5 comments on the Hacker News front page · johngustafson.net
+22 points and 14 comments on the Hacker News front page · arclikes.com
 </td>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 2h ago</sub><br>
-<a href="https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next"><b>An Update from Lapham's Quarterly</b></a>
+<sub><code>HN</code>&nbsp; 1h ago</sub><br>
+<a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"><b>Why I can't sell you a €1 email inbox</b></a>
 <br><br>
-25 points and 0 comments on the Hacker News front page · laphamsquarterly.substack.com
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 12h ago</sub><br>
-<a href="https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5"><b>Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.</b></a>
-<br><br>
-Math says always. Code says until it doesn't. TL;DR: I read a WIRED story about using math to prove...
-</td>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 16h ago</sub><br>
-<a href="https://dev.to/aws-builders/i-put-a-ghost-on-kiros-approve-button-50l0"><b>I put a ghost on Kiro's Approve button</b></a>
-<br><br>
-Practicing the moment you approve an AI agent's command, on the real Kiro approval screen. Built for Kiroween 2026.
+273 points and 113 comments on the Hacker News front page · jannis.io
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 1d ago</sub><br>
+<sub><code>DEV</code>&nbsp; 6h ago</sub><br>
+<a href="https://dev.to/hemapriya_kanagala/dev-pet-corner-8-show-us-your-pets-2gf0"><b>🐾 DEV Pet Corner #8: Show Us Your Pets!</b></a>
+<br><br>
+TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...
+</td>
+<td width="50%" valign="top">
+<sub><code>DEV</code>&nbsp; 6h ago</sub><br>
+<a href="https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl"><b>🍲 Welcome to the OSS Potluck Party! 🎉</b></a>
+<br><br>
+Hoi hoi! 👋 It's event week at Necoz, so we're taking a little break from our usual weekly news....
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>STACKOVERFLOW</code>&nbsp; 2d ago</sub><br>
 <a href="https://stackoverflow.blog/2026/11/27/sandboxes-secure-inference-and-rogue-agents/"><b>Sandboxes, secure inference, and keeping agents from going rogue</b></a>
 <br><br>
 At We Are Developers, Ryan talks with Daytona CEO and cofounder Ivan Burazin about agent sandboxes and Blackbox AI CTO and cofounder Richard Risk about encrypted inference.
@@ -63,13 +63,13 @@ Laravel AutoBuilder adds a visual workflow editor to your app. Connect Eloquent 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 2d ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 3d ago</sub><br>
 <a href="https://laravel-news.com/pun-php-toolchain?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Pun: Format, Lint, and Analyze PHP With One Rust Binary</b></a>
 <br><br>
 Pun is a Rust binary in public beta that formats, lints, and analyzes PHP 8.3+ code, installs Composer packages, and reads one pun.toml config file.
 </td>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 3d ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 4d ago</sub><br>
 <a href="https://www.freecodecamp.org/news/how-wearables-can-turn-your-body-into-a-dashboard/"><b>How Wearables Can Turn Your Body Into a Dashboard</b></a>
 <br><br>
 Have you ever found yourself waking up feeling perfectly normal and then being told by your wearable app that you've slept poorly? And perhaps not only that, but somehow finding yourself…
@@ -77,13 +77,13 @@ Have you ever found yourself waking up feeling perfectly normal and then being t
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 3d ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 4d ago</sub><br>
 <a href="https://www.freecodecamp.org/news/how-to-deploy-to-amazon-s3-using-gitlab-ci-cd-and-aws-oidc-without-aws-access-keys/"><b>How to Deploy to Amazon S3 Using GitLab CI/CD and AWS OIDC Without AWS Access Keys</b></a>
 <br><br>
 When you're learning AWS, Amazon S3 is one of the services you're likely to come across early. Storage is one of the core components of cloud computing, and S3 makes it easy to store and…
 </td>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 3d ago</sub><br>
+<sub><code>GITHUB</code>&nbsp; 4d ago</sub><br>
 <a href="https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/"><b>Art of play in the age of AI</b></a>
 <br><br>
 Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers.
@@ -91,13 +91,13 @@ Now that code ships faster than ever, you have more time to spend on projects ju
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 3d ago</sub><br>
+<sub><code>GITHUB</code>&nbsp; 4d ago</sub><br>
 <a href="https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/"><b>How to choose the next safe step in application modernization</b></a>
 <br><br>
 Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill.
 </td>
 <td width="50%" valign="top">
-<sub><code>NEXT.JS</code>&nbsp; 11d ago</sub><br>
+<sub><code>NEXT.JS</code>&nbsp; 12d ago</sub><br>
 <a href="https://nextjs.org/blog/how-were-using-ai-to-make-nextjs-more-secure"><b>How we're using AI to make Next.js more secure</b></a>
 <br><br>
 Why you're seeing more Next.js security advisories, and what we're doing about it.
@@ -105,13 +105,13 @@ Why you're seeing more Next.js security advisories, and what we're doing about i
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 29 Nov 2026 14:22 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 30 Nov 2026 03:28 WIB.</sub>
 
 <!-- NEWS:END -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261129" />
-  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261129" width="100%" alt="A snake eating this year's contribution squares" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261130" />
+  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261130" width="100%" alt="A snake eating this year's contribution squares" />
 </picture>
 
 <img src="./assets/footer-dark.svg?v=46385c42c0" width="100%" alt="Thanks for stopping by" />
