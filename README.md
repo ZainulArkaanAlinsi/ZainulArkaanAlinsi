@@ -10,41 +10,41 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=06db6bdb05" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=e762b46b56" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=f5c15cb024" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=bbb06c5c49" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=1e8acdaacb" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=a2ac183341" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://arclikes.com"><b>A curated selection of Arc-inspired browsers</b></a>
+<sub><code>HN</code>&nbsp; 3h ago</sub><br>
+<a href="https://unya.github.io/xl1200-emu/"><b>Emulator for Symbolics XL-1200 Lisp machine</b></a>
 <br><br>
-22 points and 14 comments on the Hacker News front page · arclikes.com
+22 points and 3 comments on the Hacker News front page · unya.github.io
 </td>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"><b>Why I can't sell you a €1 email inbox</b></a>
+<sub><code>HN</code>&nbsp; 4h ago</sub><br>
+<a href="https://cyrusjavan.com/posts/solving-with-uniqueness/"><b>Sudoku's Hidden Rule</b></a>
 <br><br>
-273 points and 113 comments on the Hacker News front page · jannis.io
+158 points and 69 comments on the Hacker News front page · cyrusjavan.com
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 6h ago</sub><br>
-<a href="https://dev.to/hemapriya_kanagala/dev-pet-corner-8-show-us-your-pets-2gf0"><b>🐾 DEV Pet Corner #8: Show Us Your Pets!</b></a>
+<sub><code>DEV</code>&nbsp; 8h ago</sub><br>
+<a href="https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e"><b>A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent</b></a>
 <br><br>
-TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...
+One static page registers four WebMCP tools. A type check, a headless Chrome test and Google's webmcp-evals smoke runner verify them with no model and no API key. Driven by webmcp-extension…
 </td>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 6h ago</sub><br>
-<a href="https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl"><b>🍲 Welcome to the OSS Potluck Party! 🎉</b></a>
+<sub><code>DEV</code>&nbsp; 13h ago</sub><br>
+<a href="https://dev.to/le_beltagy/who-pages-you-when-your-incident-bot-breaks-19g3"><b>Who Pages You When Your Incident Bot Breaks?</b></a>
 <br><br>
-Hoi hoi! 👋 It's event week at Necoz, so we're taking a little break from our usual weekly news....
+An AWS incident response drill for the failure nobody gets paged about, with two diagrams and a five-case Python exercise.
 </td>
 </tr>
 <tr>
@@ -55,7 +55,7 @@ Hoi hoi! 👋 It's event week at Necoz, so we're taking a little break from our 
 At We Are Developers, Ryan talks with Daytona CEO and cofounder Ivan Burazin about agent sandboxes and Blackbox AI CTO and cofounder Richard Risk about encrypted inference.
 </td>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 2d ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 3d ago</sub><br>
 <a href="https://laravel-news.com/laravel-autobuilder?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel AutoBuilder: Build Visual Automation Workflows</b></a>
 <br><br>
 Laravel AutoBuilder adds a visual workflow editor to your app. Connect Eloquent events, conditions, and actions, then extend it with custom PHP bricks.
@@ -105,7 +105,7 @@ Why you're seeing more Next.js security advisories, and what we're doing about i
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 30 Nov 2026 03:28 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 30 Nov 2026 15:15 WIB.</sub>
 
 <!-- NEWS:END -->
 
