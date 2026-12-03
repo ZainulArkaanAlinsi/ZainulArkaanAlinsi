@@ -10,108 +10,108 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=bf35641e65" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=78c316020e" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=deae82ab1f" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=b5097e5d77" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=062bfb2c45" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=9d040077c7" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<sub><code>LOBSTERS</code>&nbsp; 1h ago</sub><br>
+<a href="https://files.usenix.org/s3fs-public/cdn/osdi20-boos.pdf"><b>Theseus: an Experiment in Operating System Structure and State Management (2020)</b></a>
+<br><br>
+Abstract: This paper describes an operating system (OS) called Theseus. Theseus is the result of multi-year experimentation to redesign and improve OS modularity by reducing the states one…
+</td>
+<td width="50%" valign="top">
 <sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/"><b>Can we stop with the vulnerability fear, uncertainty and doubt, please</b></a>
+<a href="https://joost.blog/share-of-new/"><b>Only 22% of new sites run WordPress</b></a>
 <br><br>
-5 points and 0 comments on the Hacker News front page · shubs.io
-</td>
-<td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 3h ago</sub><br>
-<a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"><b>Warren Buffett has died</b></a>
-<br><br>
-https://berkshirehathaway.com/dec0126.pdf https://www.nbcnews.com/business/business-news/warren-buffet...
+6 points and 2 comments on the Hacker News front page · joost.blog
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 6h ago</sub><br>
-<a href="https://laravel-news.com/laravel-rust?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel Rust: A New Rust Web Framework From Laravel</b></a>
+<sub><code>HN</code>&nbsp; 2h ago</sub><br>
+<a href="https://github.com/dellarb/registreasy"><b>Show HN: Self-hosted Docker image registry. One container, two simple accounts</b></a>
 <br><br>
-Laravel Rust is a new open-source web framework for Rust with routing, models, auth, queues, and Inertia support, compiled into a single binary.
+I wanted somewhere to push my own Docker images and pull them from my other hosts. The registries I tried were either bare cli and complex config file driven or full fruit complex…
 </td>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 6h ago</sub><br>
-<a href="https://laravel-news.com/laravel-converse-agent-kit?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel Converse and Agent Kit for Chat Bots and AI Agents</b></a>
+<sub><code>GITHUB</code>&nbsp; 12h ago</sub><br>
+<a href="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/"><b>How do you build securely when AI is writing more of the code?</b></a>
 <br><br>
-Laravel Converse is a new first-party package for chat bots in Slack, Telegram, GitHub, and web chat. Agent Kit is a starter kit for AI agents.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>NEXT.JS</code>&nbsp; 8h ago</sub><br>
-<a href="https://nextjs.org/blog/upcoming-nextjs-security-release-december-2026"><b>Upcoming Next.js December Security Release</b></a>
-<br><br>
-Next.js is preparing a scheduled December security release for December 15, 2026.
-</td>
-<td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 9h ago</sub><br>
-<a href="https://www.freecodecamp.org/news/social-engineering-attacks-developers/"><b>How Social Engineering Attacks work and How to Defend Against Them</b></a>
-<br><br>
-Developers spend a lot of time making sure their code is secure. They check dependencies, fix vulnerabilities, review pull requests, and try to catch anything that could put their…
+AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 9h ago</sub><br>
-<a href="https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark/"><b>How to Standardize Healthcare Data Using OMOP CDM and PySpark</b></a>
+<sub><code>STACKOVERFLOW</code>&nbsp; 12h ago</sub><br>
+<a href="https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/"><b>Closing the knowledge loop</b></a>
 <br><br>
-Healthcare data comes from various systems like electronic health records (EHRs), laboratory systems, pharmacies, medical imaging systems, and billing applications. And each system may use…
+Check out the new features and capabilities now available in Stack Internal and Stack Internal Community. Try Stack Internal for free by visiting stackinternal.com.
 </td>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 9h ago</sub><br>
-<a href="https://dev.to/jess/i-didnt-know-what-a-git-forge-was-until-last-month-2g0k"><b>I didn't know what a &quot;git forge&quot; was until last month</b></a>
+<sub><code>FREECODECAMP</code>&nbsp; 13h ago</sub><br>
+<a href="https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/"><b>The Math Behind Using LoRA to Fine-Tune LLMs</b></a>
 <br><br>
-We recently announced a partnership with Entire, the Git forge for agent-human collaboration. Do you...
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 9h ago</sub><br>
-<a href="https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj"><b>One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight</b></a>
-<br><br>
-Why standard request-based rate limiting fails for LLM endpoints, how a 10-request test exposed the gap, and a 4-step defense to cap your AI costs.
-</td>
-<td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 17h ago</sub><br>
-<a href="https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/"><b>How can you trust your code when you didn’t write it?</b></a>
-<br><br>
-Recorded at WeAreDevelopers, Ryan chats with Momentic’s Jeff An, Qodo’s Itamar Friedman, and Zerops’ Francesco Ciulla about building custom software factories to verify code you didn’t…
+If you've been following the world of Large Language Models (LLMs), one term you have likely come across is fine-tuning. But what actually happens under the hood? What does it do to the…
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 1d ago</sub><br>
-<a href="https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"><b>More agents, fewer blind spots: Inside GitHub Copilot code review</b></a>
+<sub><code>NEXT.JS</code>&nbsp; 13h ago</sub><br>
+<a href="https://nextjs.org/blog/native-languages-in-nextjs"><b>Native Languages in Next.js</b></a>
 <br><br>
-How Copilot code review combines independent AI reviewers to find more bugs with less noise.
+Next.js 16.5 introduces experimental Go support with route.go, alongside the first phase of rewriting the next start server in Go.
 </td>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 1d ago</sub><br>
-<a href="https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/"><b>Private vulnerability reporting is reshaping open source security on GitHub</b></a>
+<sub><code>NEXT.JS</code>&nbsp; 13h ago</sub><br>
+<a href="https://nextjs.org/blog/next-16-5"><b>Next.js 16.5</b></a>
 <br><br>
-More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times…
+Next.js 16.5 brings faster Turbopack builds, cross-deployment caching, Go Route Handlers, and more.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>DEV</code>&nbsp; 13h ago</sub><br>
+<a href="https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f"><b>is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!</b></a>
+<br><br>
+Hoi hoi!👋 YAAAAAY!!! 😸🎉🎉🎉 is-kit has reached 200 GitHub stars!! ⭐ ...
+</td>
+<td width="50%" valign="top">
+<sub><code>FREECODECAMP</code>&nbsp; 14h ago</sub><br>
+<a href="https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/"><b>How to Use SQLAlchemy ORM to Work with Databases in Python</b></a>
+<br><br>
+Python applications often store their data in relational databases. When you write the SQL yourself, you also have to turn rows into objects, link related records, and protect queries…
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>DEV</code>&nbsp; 15h ago</sub><br>
+<a href="https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8"><b>Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?</b></a>
+<br><br>
+Gemma 4 12B, as served on an 8 GB RTX 3050, answered 485 of 500 tool-calling tasks. E4B needs thinking on to reach 435, at 2.19x the time; E2B misses most of them. For an agent on this…
+</td>
+<td width="50%" valign="top">
+<sub><code>STACKOVERFLOW</code>&nbsp; 1d ago</sub><br>
+<a href="https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/"><b>Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation</b></a>
+<br><br>
+Stack Overflow Director of Platform Engineering Peter O’Connor sits down with Sagnik Nandy, CTO at Docusign. They dive into how engineering leaders can cut through AI hype with a relentless…
 </td>
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 02 Dec 2026 09:20 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Next.js · Lobsters · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 03 Dec 2026 14:12 WIB.</sub>
 
 <!-- NEWS:END -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261202" />
-  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261202" width="100%" alt="A snake eating this year's contribution squares" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261203" />
+  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261203" width="100%" alt="A snake eating this year's contribution squares" />
 </picture>
 
 <img src="./assets/footer-dark.svg?v=46385c42c0" width="100%" alt="Thanks for stopping by" />
