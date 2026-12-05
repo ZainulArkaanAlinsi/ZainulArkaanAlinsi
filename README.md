@@ -10,11 +10,11 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=9d3462e5bd" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=4c01550de2" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=2f24741b4e" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=cf9981ec20" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=1796fe3ee3" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=836e3230e9" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
@@ -22,40 +22,40 @@
 <tr>
 <td width="50%" valign="top">
 <sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://blog.cr.yp.to/20220805-nsa.html"><b>NSA, NIST, and post-quantum cryptography</b></a>
+<a href="https://dreamstation.systems/personal/dkimdebian.html"><b>DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166</b></a>
 <br><br>
-3 points and 0 comments on the Hacker News front page · blog.cr.yp.to
+64 points and 3 comments on the Hacker News front page · dreamstation.systems
 </td>
 <td width="50%" valign="top">
 <sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE"><b>Pipedream Cybersecurity Incident</b></a>
+<a href="https://ibexlang.org/polars.html"><b>Show HN: Ibex a C++ engine for Polars and standalone DSL</b></a>
 <br><br>
-13 points and 2 comments on the Hacker News front page · status.perplexity.com
+IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame…
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 12h ago</sub><br>
-<a href="https://dev.to/copyleftdev/before-ai-we-made-our-slop-by-hand-a-brief-museum-tour-3blh"><b>Before AI, we made our slop by hand: a brief museum tour</b></a>
+<sub><code>DEV</code>&nbsp; 5h ago</sub><br>
+<a href="https://dev.to/gde/keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage-39lj"><b>Keep Concurrent AI Requests Separate in NestJS with AsyncLocalStorage</b></a>
 <br><br>
-Some complaints about AI-generated code come with a remarkably flattering account of what came...
+Two users start agent work at the same time. One closes the connection. The other request continues....
 </td>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 12h ago</sub><br>
-<a href="https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e"><b>Congrats to November's MLH x DEV Writing Challenge Winner!</b></a>
+<sub><code>DEV</code>&nbsp; 6h ago</sub><br>
+<a href="https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c"><b>Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every…</b></a>
 <br><br>
-November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...
+Part 4 was about breadth: the project went from 101 monuments to 201, and the map reached every...
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 15h ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 1d ago</sub><br>
 <a href="https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/"><b>How to Build an LLM Traffic-Aware AI Inference Platform on Kubernetes with Prefix-Cache Aware…</b></a>
 <br><br>
 In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica and another with two, on a total of 3 GPUs…
 </td>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 15h ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 1d ago</sub><br>
 <a href="https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/"><b>Build iOS &amp; Android Apps with Claude Code, Expo, and Parallel AI Agents</b></a>
 <br><br>
 Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, so you can open them in a browser on Windows or macOS and give AI coding agents access to them. Expo's QA…
@@ -63,13 +63,13 @@ Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, s
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 23h ago</sub><br>
+<sub><code>STACKOVERFLOW</code>&nbsp; 1d ago</sub><br>
 <a href="https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/"><b>Escaping the &quot;large language molasses&quot; of the agentic web</b></a>
 <br><br>
 Ryan chats with Dr. Robert “Bobby” Blumofe, CTO at Akamai, about preventing the agentic web from slowing down into large language molasses; why distributing inference across the core, edge…
 </td>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 2d ago</sub><br>
+<sub><code>GITHUB</code>&nbsp; 3d ago</sub><br>
 <a href="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/"><b>How do you build securely when AI is writing more of the code?</b></a>
 <br><br>
 AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.
@@ -77,13 +77,13 @@ AI writes more code, faster, but security still needs your judgment. See how Git
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>NEXT.JS</code>&nbsp; 2d ago</sub><br>
+<sub><code>NEXT.JS</code>&nbsp; 3d ago</sub><br>
 <a href="https://nextjs.org/blog/native-languages-in-nextjs"><b>Native Languages in Next.js</b></a>
 <br><br>
 Next.js 16.5 introduces experimental Go support with route.go, alongside the first phase of rewriting the next start server in Go.
 </td>
 <td width="50%" valign="top">
-<sub><code>NEXT.JS</code>&nbsp; 2d ago</sub><br>
+<sub><code>NEXT.JS</code>&nbsp; 3d ago</sub><br>
 <a href="https://nextjs.org/blog/next-16-5"><b>Next.js 16.5</b></a>
 <br><br>
 Next.js 16.5 brings faster Turbopack builds, cross-deployment caching, Go Route Handlers, and more.
@@ -105,13 +105,13 @@ Phactorial turns LaTeX and MathML into SVG, PNG, MathML, and Word equations in p
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 05 Dec 2026 14:41 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 06 Dec 2026 03:27 WIB.</sub>
 
 <!-- NEWS:END -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261205" />
-  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261205" width="100%" alt="A snake eating this year's contribution squares" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261206" />
+  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261206" width="100%" alt="A snake eating this year's contribution squares" />
 </picture>
 
 <img src="./assets/footer-dark.svg?v=46385c42c0" width="100%" alt="Thanks for stopping by" />
