@@ -10,11 +10,11 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=2014f486c1" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=9d3462e5bd" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=3d6818b4eb" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=2f24741b4e" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=4198d72af7" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=1796fe3ee3" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
@@ -22,40 +22,40 @@
 <tr>
 <td width="50%" valign="top">
 <sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://github.com/needlestack/lest-c64"><b>C64 3D first person game written in assembly by an LLM</b></a>
+<a href="https://blog.cr.yp.to/20220805-nsa.html"><b>NSA, NIST, and post-quantum cryptography</b></a>
 <br><br>
-31 points and 2 comments on the Hacker News front page · github.com
+3 points and 0 comments on the Hacker News front page · blog.cr.yp.to
 </td>
 <td width="50%" valign="top">
 <sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"><b>Measuring model capabilities for pacing the frontier</b></a>
+<a href="https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE"><b>Pipedream Cybersecurity Incident</b></a>
 <br><br>
-42 points and 10 comments on the Hacker News front page · anthropic.com
+13 points and 2 comments on the Hacker News front page · status.perplexity.com
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 1h ago</sub><br>
+<sub><code>DEV</code>&nbsp; 12h ago</sub><br>
+<a href="https://dev.to/copyleftdev/before-ai-we-made-our-slop-by-hand-a-brief-museum-tour-3blh"><b>Before AI, we made our slop by hand: a brief museum tour</b></a>
+<br><br>
+Some complaints about AI-generated code come with a remarkably flattering account of what came...
+</td>
+<td width="50%" valign="top">
+<sub><code>DEV</code>&nbsp; 12h ago</sub><br>
 <a href="https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e"><b>Congrats to November's MLH x DEV Writing Challenge Winner!</b></a>
 <br><br>
 November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...
 </td>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 2h ago</sub><br>
-<a href="https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e"><b>Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and…</b></a>
-<br><br>
-TL;DR Welcome back to Dev Opportunity Radar! 💙 This is a weekly series where I share...
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 4h ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 15h ago</sub><br>
 <a href="https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/"><b>How to Build an LLM Traffic-Aware AI Inference Platform on Kubernetes with Prefix-Cache Aware…</b></a>
 <br><br>
 In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica and another with two, on a total of 3 GPUs…
 </td>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 4h ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 15h ago</sub><br>
 <a href="https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/"><b>Build iOS &amp; Android Apps with Claude Code, Expo, and Parallel AI Agents</b></a>
 <br><br>
 Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, so you can open them in a browser on Windows or macOS and give AI coding agents access to them. Expo's QA…
@@ -63,7 +63,7 @@ Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, s
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 12h ago</sub><br>
+<sub><code>STACKOVERFLOW</code>&nbsp; 23h ago</sub><br>
 <a href="https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/"><b>Escaping the &quot;large language molasses&quot; of the agentic web</b></a>
 <br><br>
 Ryan chats with Dr. Robert “Bobby” Blumofe, CTO at Akamai, about preventing the agentic web from slowing down into large language molasses; why distributing inference across the core, edge…
@@ -91,13 +91,13 @@ Next.js 16.5 brings faster Turbopack builds, cross-deployment caching, Go Route 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 2d ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 3d ago</sub><br>
 <a href="https://laravel-news.com/laravel-13-45-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Migration Durations and Job Memory Usage in Laravel 13.45</b></a>
 <br><br>
 Laravel 13.45 adds a migration duration to MigrationEnded, peak memory usage to JobAttempted, batched database cache writes, and stricter SVG validation.
 </td>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 2d ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 3d ago</sub><br>
 <a href="https://laravel-news.com/phactorial-php-math-latex-svg?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Phactorial: Render LaTeX Math to SVG and PNG in PHP</b></a>
 <br><br>
 Phactorial turns LaTeX and MathML into SVG, PNG, MathML, and Word equations in plain PHP, with Markdown, Blade, and mail examples for Laravel apps.
@@ -105,7 +105,7 @@ Phactorial turns LaTeX and MathML into SVG, PNG, MathML, and Word equations in p
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 05 Dec 2026 03:47 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 05 Dec 2026 14:41 WIB.</sub>
 
 <!-- NEWS:END -->
 
