@@ -10,11 +10,11 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=4c01550de2" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=408a678227" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=cf9981ec20" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=bb400c978b" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=836e3230e9" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=87cef40143" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
@@ -22,29 +22,29 @@
 <tr>
 <td width="50%" valign="top">
 <sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://dreamstation.systems/personal/dkimdebian.html"><b>DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166</b></a>
+<a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"><b>OpenSSH adds support for composite ML-DSA 87 / ECDSA p384</b></a>
 <br><br>
-64 points and 3 comments on the Hacker News front page · dreamstation.systems
+53 points and 11 comments on the Hacker News front page · github.com
 </td>
 <td width="50%" valign="top">
 <sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://ibexlang.org/polars.html"><b>Show HN: Ibex a C++ engine for Polars and standalone DSL</b></a>
+<a href="https://polyproto.org/blog/2026/12/04/pqc-situation/"><b>A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto</b></a>
 <br><br>
-IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame…
+8 points and 3 comments on the Hacker News front page · polyproto.org
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 5h ago</sub><br>
-<a href="https://dev.to/gde/keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage-39lj"><b>Keep Concurrent AI Requests Separate in NestJS with AsyncLocalStorage</b></a>
+<sub><code>DEV</code>&nbsp; 2h ago</sub><br>
+<a href="https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg"><b>The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Problem Solving</b></a>
 <br><br>
-Two users start agent work at the same time. One closes the connection. The other request continues....
+Semester 7 just wrapped up, and it got me thinking back to some commute lore from Phase 1—about three...
 </td>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 6h ago</sub><br>
-<a href="https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c"><b>Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every…</b></a>
+<sub><code>DEV</code>&nbsp; 13h ago</sub><br>
+<a href="https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4"><b>Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D &lt; N * C Law, and Keeping Agent…</b></a>
 <br><br>
-Part 4 was about breadth: the project went from 101 monuments to 201, and the map reached every...
+Answering the toughest engineering questions from Part 5: why prose rules still lose 9.87% of the time, the D &lt; N * C crossover law for deterministic locks, garbage-collecting stale scars…
 </td>
 </tr>
 <tr>
@@ -91,13 +91,13 @@ Next.js 16.5 brings faster Turbopack builds, cross-deployment caching, Go Route 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 3d ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 4d ago</sub><br>
 <a href="https://laravel-news.com/laravel-13-45-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Migration Durations and Job Memory Usage in Laravel 13.45</b></a>
 <br><br>
 Laravel 13.45 adds a migration duration to MigrationEnded, peak memory usage to JobAttempted, batched database cache writes, and stricter SVG validation.
 </td>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 3d ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 4d ago</sub><br>
 <a href="https://laravel-news.com/phactorial-php-math-latex-svg?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Phactorial: Render LaTeX Math to SVG and PNG in PHP</b></a>
 <br><br>
 Phactorial turns LaTeX and MathML into SVG, PNG, MathML, and Word equations in plain PHP, with Markdown, Blade, and mail examples for Laravel apps.
@@ -105,7 +105,7 @@ Phactorial turns LaTeX and MathML into SVG, PNG, MathML, and Word equations in p
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 06 Dec 2026 03:27 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 06 Dec 2026 14:27 WIB.</sub>
 
 <!-- NEWS:END -->
 
