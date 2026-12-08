@@ -10,108 +10,108 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=8efa055189" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=4df31f19bc" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=3e132ef812" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=7e091c9b2e" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=fe396870c7" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=bc6d855a4b" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 34m ago</sub><br>
-<a href="https://www.youtube.com/watch?v=e0gg-QU7tTo"><b>The Nvidia Trainwreck</b></a>
+<sub><code>HN</code>&nbsp; 1h ago</sub><br>
+<a href="https://www.sidewalkarchive.com"><b>Sidewalk Archive: How has ordinary life changed since the earliest films?</b></a>
 <br><br>
-7 points and 0 comments on the Hacker News front page · youtube.com
+9 points and 1 comment on the Hacker News front page · sidewalkarchive.com
 </td>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 44m ago</sub><br>
-<a href="https://dev.to/thethirdcup/your-first-letter-your-3-words-3440"><b>Your First Letter, Your 3 Words! 👀✨</b></a>
+<sub><code>HN</code>&nbsp; 1h ago</sub><br>
+<a href="https://github.com/FrickHazard/typescript-riemann-hypothesis"><b>Building a theorem prover in pure TypeScript Types and proving Riemann with it</b></a>
 <br><br>
-Have you ever wondered what three words match the first letter of your name? 🤔 It's simple: Take the...
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 2h ago</sub><br>
-<a href="https://defensesindepth.bio/quantifying-the-mathocalypse/"><b>Quantifying the Mathocalypse</b></a>
-<br><br>
-4 points and 0 comments on the Hacker News front page · defensesindepth.bio
-</td>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 5h ago</sub><br>
-<a href="https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci"><b>From Self-Sustaining Agents to &quot;Binge Building&quot;: Are We Entering Software’s Avatar Era?</b></a>
-<br><br>
-Two of the sharpest minds in AI, one from Microsoft AI (MAI) and one from Google DeepMind, recently...
+All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true. The entire Riemann hypothesis proof exported fully into typescript types that a TS kernel can…
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 2d ago</sub><br>
-<a href="https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/"><b>How to Build an LLM Traffic-Aware AI Inference Platform on Kubernetes with Prefix-Cache Aware…</b></a>
+<sub><code>FREECODECAMP</code>&nbsp; 3h ago</sub><br>
+<a href="https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/"><b>How to Build a Container Runtime in Go</b></a>
 <br><br>
-In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica and another with two, on a total of 3 GPUs…
+When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems…
 </td>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 2d ago</sub><br>
-<a href="https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/"><b>Build iOS &amp; Android Apps with Claude Code, Expo, and Parallel AI Agents</b></a>
+<sub><code>STACKOVERFLOW</code>&nbsp; 7h ago</sub><br>
+<a href="https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/"><b>AI won't replace project managers, but it is reshaping how work gets done</b></a>
 <br><br>
-Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, so you can open them in a browser on Windows or macOS and give AI coding agents access to them. Expo's QA…
+Your friendly neighborhood TPM is evolving from a Gantt chart warrior to an AI-augmented systems architect.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 2d ago</sub><br>
-<a href="https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/"><b>Escaping the &quot;large language molasses&quot; of the agentic web</b></a>
+<sub><code>GITHUB</code>&nbsp; 9h ago</sub><br>
+<a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"><b>Copilot Fusion: #1 among coding agents, at one-third the cost</b></a>
 <br><br>
-Ryan chats with Dr. Robert “Bobby” Blumofe, CTO at Akamai, about preventing the agentic web from slowing down into large language molasses; why distributing inference across the core, edge…
+Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding…
 </td>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 4d ago</sub><br>
+<sub><code>DEV</code>&nbsp; 10h ago</sub><br>
+<a href="https://dev.to/necoz/bench-whiskers-01-watching-what-happens-on-the-wire-before-if-makes-sense-1295"><b>Bench &amp; Whiskers #01 - Watching What Happens on the Wire Before `if` Makes Sense 🐾</b></a>
+<br><br>
+Hello, fellow curious minds! ☕🐾 When we write software, conditions feel so light and effortless. You...
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>DEV</code>&nbsp; 10h ago</sub><br>
+<a href="https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55"><b>DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features…</b></a>
+<br><br>
+Hello everyone! Some of you may already seen the message of the status of our...
+</td>
+<td width="50%" valign="top">
+<sub><code>FREECODECAMP</code>&nbsp; 11h ago</sub><br>
+<a href="https://www.freecodecamp.org/news/how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css/"><b>How to Build a Retro Dashboard with WebDataRocks, Highcharts, and Pure CSS</b></a>
+<br><br>
+Hi! I'm Daria, and I'm back with another data visualization pet project. In my previous tutorial, I built a university ranking dashboard that you can check out here. This time, I wanted to…
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>LARAVEL</code>&nbsp; 12h ago</sub><br>
+<a href="https://laravel-news.com/fuse-for-laravel-rust-and-laravel-go-circuit-breakers-for-queue-jobs?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Fuse for Laravel Rust and Laravel Go: Circuit Breakers for Queue Jobs</b></a>
+<br><br>
+Fuse, the circuit breaker for Laravel queue jobs, now runs on Laravel Rust and Laravel Go. When an API goes down, the circuit opens and your queue keeps moving.
+</td>
+<td width="50%" valign="top">
+<sub><code>LARAVEL</code>&nbsp; 23h ago</sub><br>
+<a href="https://laravel-news.com/laravel-cloud-rails-django-go-node?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel Cloud Adds Rails, Django, and Node Apps, Cloud MCP</b></a>
+<br><br>
+Laravel Cloud now deploys Rails, Django, Go, and Node apps, and adds Cloud MCP for coding agents, domain registration, error tracking, and more.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>GITHUB</code>&nbsp; 5d ago</sub><br>
 <a href="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/"><b>How do you build securely when AI is writing more of the code?</b></a>
 <br><br>
 AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
-<sub><code>NEXT.JS</code>&nbsp; 4d ago</sub><br>
+<sub><code>NEXT.JS</code>&nbsp; 5d ago</sub><br>
 <a href="https://nextjs.org/blog/native-languages-in-nextjs"><b>Native Languages in Next.js</b></a>
 <br><br>
 Next.js 16.5 introduces experimental Go support with route.go, alongside the first phase of rewriting the next start server in Go.
 </td>
-<td width="50%" valign="top">
-<sub><code>NEXT.JS</code>&nbsp; 4d ago</sub><br>
-<a href="https://nextjs.org/blog/next-16-5"><b>Next.js 16.5</b></a>
-<br><br>
-Next.js 16.5 brings faster Turbopack builds, cross-deployment caching, Go Route Handlers, and more.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 5d ago</sub><br>
-<a href="https://laravel-news.com/laravel-13-45-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Migration Durations and Job Memory Usage in Laravel 13.45</b></a>
-<br><br>
-Laravel 13.45 adds a migration duration to MigrationEnded, peak memory usage to JobAttempted, batched database cache writes, and stricter SVG validation.
-</td>
-<td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 5d ago</sub><br>
-<a href="https://laravel-news.com/phactorial-php-math-latex-svg?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Phactorial: Render LaTeX Math to SVG and PNG in PHP</b></a>
-<br><br>
-Phactorial turns LaTeX and MathML into SVG, PNG, MathML, and Word equations in plain PHP, with Markdown, Blade, and mail examples for Laravel apps.
-</td>
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 07 Dec 2026 15:03 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 08 Dec 2026 08:57 WIB.</sub>
 
 <!-- NEWS:END -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261207" />
-  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261207" width="100%" alt="A snake eating this year's contribution squares" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261208" />
+  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261208" width="100%" alt="A snake eating this year's contribution squares" />
 </picture>
 
 <img src="./assets/footer-dark.svg?v=46385c42c0" width="100%" alt="Thanks for stopping by" />
