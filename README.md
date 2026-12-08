@@ -10,66 +10,66 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=4df31f19bc" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=85a1dfa6be" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=7e091c9b2e" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=f39e194d7d" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=bc6d855a4b" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=dade079f28" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://www.sidewalkarchive.com"><b>Sidewalk Archive: How has ordinary life changed since the earliest films?</b></a>
+<sub><code>HN</code>&nbsp; 9m ago</sub><br>
+<a href="https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations"><b>Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations</b></a>
 <br><br>
-9 points and 1 comment on the Hacker News front page · sidewalkarchive.com
+16 points and 0 comments on the Hacker News front page · inkl.com
 </td>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://github.com/FrickHazard/typescript-riemann-hypothesis"><b>Building a theorem prover in pure TypeScript Types and proving Riemann with it</b></a>
+<sub><code>HN</code>&nbsp; 28m ago</sub><br>
+<a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"><b>Copilot Fusion: #1 among coding agents, at one-third the cost</b></a>
 <br><br>
-All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true. The entire Riemann hypothesis proof exported fully into typescript types that a TS kernel can…
+8 points and 0 comments on the Hacker News front page · blog.github.com
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 3h ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 4h ago</sub><br>
+<a href="https://laravel-news.com/progress-laravel-job-tracking?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Progress: Track Laravel Jobs and Item History</b></a>
+<br><br>
+Progress tracks Laravel jobs and imports with Eloquent models. Count processed records, inspect failures, and let the package manage job status.
+</td>
+<td width="50%" valign="top">
+<sub><code>DEV</code>&nbsp; 4h ago</sub><br>
+<a href="https://dev.to/aws-builders/amazon-ergo-review-fast-open-and-cheap-for-coding-agents-462p"><b>Amazon Ergo Review: Fast, Open and Cheap for Coding Agents</b></a>
+<br><br>
+My review of Amazon Ergo after a week of launch coverage and hands-on Kiro CLI use. Fast tokens, open weights, and a cost catch to plan for.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>DEV</code>&nbsp; 6h ago</sub><br>
+<a href="https://dev.to/harsh2644/whats-the-one-thing-you-never-let-ai-touch-in-your-codebase-ken"><b>What's the One Thing You Never Let AI Touch in Your Codebase?</b></a>
+<br><br>
+Let's play a game. 🎮 Imagine your AI assistant has full access to your repo. It's fast, it's...
+</td>
+<td width="50%" valign="top">
+<sub><code>STACKOVERFLOW</code>&nbsp; 9h ago</sub><br>
+<a href="https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/"><b>The real economics of AI inference</b></a>
+<br><br>
+Ryan chats with Dan Fu, Senior Vice President of Research at Together AI, about why running AI day-to-day costs so much more than building it in the first place, how servers divide up the…
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>FREECODECAMP</code>&nbsp; 19h ago</sub><br>
 <a href="https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/"><b>How to Build a Container Runtime in Go</b></a>
 <br><br>
 When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems…
 </td>
 <td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 7h ago</sub><br>
-<a href="https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/"><b>AI won't replace project managers, but it is reshaping how work gets done</b></a>
-<br><br>
-Your friendly neighborhood TPM is evolving from a Gantt chart warrior to an AI-augmented systems architect.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 9h ago</sub><br>
-<a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"><b>Copilot Fusion: #1 among coding agents, at one-third the cost</b></a>
-<br><br>
-Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding…
-</td>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 10h ago</sub><br>
-<a href="https://dev.to/necoz/bench-whiskers-01-watching-what-happens-on-the-wire-before-if-makes-sense-1295"><b>Bench &amp; Whiskers #01 - Watching What Happens on the Wire Before `if` Makes Sense 🐾</b></a>
-<br><br>
-Hello, fellow curious minds! ☕🐾 When we write software, conditions feel so light and effortless. You...
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 10h ago</sub><br>
-<a href="https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55"><b>DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features…</b></a>
-<br><br>
-Hello everyone! Some of you may already seen the message of the status of our...
-</td>
-<td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 11h ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 1d ago</sub><br>
 <a href="https://www.freecodecamp.org/news/how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css/"><b>How to Build a Retro Dashboard with WebDataRocks, Highcharts, and Pure CSS</b></a>
 <br><br>
 Hi! I'm Daria, and I'm back with another data visualization pet project. In my previous tutorial, I built a university ranking dashboard that you can check out here. This time, I wanted to…
@@ -77,41 +77,41 @@ Hi! I'm Daria, and I'm back with another data visualization pet project. In my p
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 12h ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 1d ago</sub><br>
 <a href="https://laravel-news.com/fuse-for-laravel-rust-and-laravel-go-circuit-breakers-for-queue-jobs?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Fuse for Laravel Rust and Laravel Go: Circuit Breakers for Queue Jobs</b></a>
 <br><br>
 Fuse, the circuit breaker for Laravel queue jobs, now runs on Laravel Rust and Laravel Go. When an API goes down, the circuit opens and your queue keeps moving.
 </td>
-<td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 23h ago</sub><br>
-<a href="https://laravel-news.com/laravel-cloud-rails-django-go-node?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel Cloud Adds Rails, Django, and Node Apps, Cloud MCP</b></a>
-<br><br>
-Laravel Cloud now deploys Rails, Django, Go, and Node apps, and adds Cloud MCP for coding agents, domain registration, error tracking, and more.
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <sub><code>GITHUB</code>&nbsp; 5d ago</sub><br>
 <a href="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/"><b>How do you build securely when AI is writing more of the code?</b></a>
 <br><br>
 AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-<sub><code>NEXT.JS</code>&nbsp; 5d ago</sub><br>
+<sub><code>NEXT.JS</code>&nbsp; 6d ago</sub><br>
 <a href="https://nextjs.org/blog/native-languages-in-nextjs"><b>Native Languages in Next.js</b></a>
 <br><br>
 Next.js 16.5 introduces experimental Go support with route.go, alongside the first phase of rewriting the next start server in Go.
 </td>
+<td width="50%" valign="top">
+<sub><code>NEXT.JS</code>&nbsp; 6d ago</sub><br>
+<a href="https://nextjs.org/blog/next-16-5"><b>Next.js 16.5</b></a>
+<br><br>
+Next.js 16.5 brings faster Turbopack builds, cross-deployment caching, Go Route Handlers, and more.
+</td>
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 08 Dec 2026 08:57 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 09 Dec 2026 01:19 WIB.</sub>
 
 <!-- NEWS:END -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261208" />
-  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261208" width="100%" alt="A snake eating this year's contribution squares" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261209" />
+  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261209" width="100%" alt="A snake eating this year's contribution squares" />
 </picture>
 
 <img src="./assets/footer-dark.svg?v=46385c42c0" width="100%" alt="Thanks for stopping by" />
