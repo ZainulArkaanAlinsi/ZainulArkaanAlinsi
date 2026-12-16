@@ -10,108 +10,108 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=3cb53bde1a" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=6662f729c7" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=8b40cab676" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=efdafc4392" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=c5a2d8c703" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=554b732824" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 2h ago</sub><br>
-<a href="https://mm7382.github.io/pec-ai-agent-training/connector-panel-cutouts.html"><b>Panel Cutout Dimensions for USB, RJ45, M12, DB9 and XLR Connectors</b></a>
+<sub><code>HN</code>&nbsp; 29m ago</sub><br>
+<a href="https://dev.meta.ai/models/muse-ember"><b>Muse Ember 1.1</b></a>
 <br><br>
-8 points and 2 comments on the Hacker News front page · mm7382.github.io
+7 points and 3 comments on the Hacker News front page · dev.meta.ai
 </td>
+<td width="50%" valign="top">
+<sub><code>HN</code>&nbsp; 54m ago</sub><br>
+<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"><b>Gemini Live 1 and Gemini Live Duplex 1</b></a>
+<br><br>
+61 points and 8 comments on the Hacker News front page · blog.google
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <sub><code>DEV</code>&nbsp; 2h ago</sub><br>
-<a href="https://dev.to/thethirdcup/the-third-cup-has-a-new-door-now-on-github-30he"><b>The Third Cup Has a New Door: Now on GitHub ☕</b></a>
+<a href="https://dev.to/googleai/exploring-decision-models-part-2-testing-gemini-decision-2-j47"><b>Exploring Decision Models, Part 2: Testing Gemini Decision 2</b></a>
 <br><br>
-Some cafés have only one door. You walk in, order a coffee, find a seat, listen to someone else's...
+Google's new Gemini Decision 2 is faster on small to medium tasks and unlocks new use cases that failed on Decision 1.
+</td>
+<td width="50%" valign="top">
+<sub><code>GITHUB</code>&nbsp; 3h ago</sub><br>
+<a href="https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"><b>How to use evals to make GitHub Copilot more effective</b></a>
+<br><br>
+This step-by-step guide will help you make and improve the skills you use every day.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 3h ago</sub><br>
-<a href="https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"><b>I don't want to brag but I solved cell phones in the classroom</b></a>
+<sub><code>LARAVEL</code>&nbsp; 4h ago</sub><br>
+<a href="https://laravel-news.com/laravel-rust-go-0-4-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel Rust and Go v0.4: Unique Jobs, Precognition</b></a>
 <br><br>
-275 points and 157 comments on the Hacker News front page · jaywamsted.substack.com
+Laravel Rust and Laravel Go 0.4.0 add unique queue jobs, live form validation with Precognition, filtered eager loads, and authentication events.
 </td>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 13h ago</sub><br>
-<a href="https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/"><b>How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained</b></a>
+<sub><code>DEV</code>&nbsp; 4h ago</sub><br>
+<a href="https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49"><b>I Built a 60fps Three.js &amp; Canvas Studio for 14 YouTube Shorts—Got 16.9K Views, 16 Subs, and…</b></a>
 <br><br>
-Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes…
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>NEXT.JS</code>&nbsp; 14h ago</sub><br>
-<a href="https://nextjs.org/blog/december-2026-security-release"><b>December 2026 Security Release</b></a>
-<br><br>
-The December 2026 security release for Next.js is now available
-</td>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 15h ago</sub><br>
-<a href="https://dev.to/marcosomma/i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answer-it-we-automated-writing-code-4cgb"><b>I ask this question 1 year ago and still no one is able to answer it: &quot;We Automated Writing…</b></a>
-<br><br>
-Some considerations after spending a few months keeping my mouth shut and observing the evolution of...
+First upload went live on December 4. Less than two weeks later (12 days total), instead of editing...
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 16h ago</sub><br>
-<a href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"><b>How GitHub Copilot Fusion can save energy on coding agent tasks</b></a>
+<sub><code>FREECODECAMP</code>&nbsp; 4h ago</sub><br>
+<a href="https://www.freecodecamp.org/news/what-happens-when-rsa-encryption-actually-breaks/"><b>What Happens When RSA Encryption Actually Breaks</b></a>
 <br><br>
-In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.
+RSA-2048 protects a large part of the internet, and its security depends on integer factorization: multiplying two large prime numbers is easy, but factoring their 617-digit product back…
 </td>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 17h ago</sub><br>
-<a href="https://laravel-news.com/state-of-php-2026?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>State of PHP 2026: How Laravel Developers Use AI</b></a>
+<sub><code>LARAVEL</code>&nbsp; 5h ago</sub><br>
+<a href="https://laravel-news.com/pelican-panel-1-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Pelican Panel 1.0 Uses Filament to Manage Game Servers</b></a>
 <br><br>
-The State of PHP 2026 report is out. See how Laravel developers use AI agents, whether they still write tests, and which PHP features they want next.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 18h ago</sub><br>
-<a href="https://laravel-news.com/laravel-rust-watchlist-sqlite?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Save GitHub Repos to Your Laravel Rust Watchlist (Part 2)</b></a>
-<br><br>
-Add a form to your Laravel Rust release watchlist. Validate GitHub repository names, save them in SQLite with a model, and test the form.
-</td>
-<td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 23h ago</sub><br>
-<a href="https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/"><b>Data is a civil liberties issue</b></a>
-<br><br>
-Ryan is joined by Michael Kranz, director of engineering at the ACLU, for a deep dive on how we can protect our privacy and civil rights in the modern digital age, where the line is between…
+Pelican Panel 1.0 is a free, open source game server panel built on Laravel 13 and Filament 5. See how it runs Minecraft and other games in Docker.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <sub><code>FREECODECAMP</code>&nbsp; 1d ago</sub><br>
-<a href="https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/"><b>How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena</b></a>
+<a href="https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/"><b>How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained</b></a>
 <br><br>
-Most teams don't push every dataset into one expensive database. They drop raw files into cheap storage, describe those files in a catalog, and let analysts query them with SQL whenever…
+Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes…
+</td>
+<td width="50%" valign="top">
+<sub><code>NEXT.JS</code>&nbsp; 1d ago</sub><br>
+<a href="https://nextjs.org/blog/december-2026-security-release"><b>December 2026 Security Release</b></a>
+<br><br>
+The December 2026 security release for Next.js is now available
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>GITHUB</code>&nbsp; 1d ago</sub><br>
+<a href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"><b>How GitHub Copilot Fusion can save energy on coding agent tasks</b></a>
+<br><br>
+In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.
 </td>
 <td width="50%" valign="top">
 <sub><code>STACKOVERFLOW</code>&nbsp; 1d ago</sub><br>
-<a href="https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/"><b>The hunt for Black October: Q&amp;A on security vulnerabilities with Elyse Gunn of Nasuni</b></a>
+<a href="https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/"><b>Data is a civil liberties issue</b></a>
 <br><br>
-With AI on offense, every org out there has to shore up their defense.
+Ryan is joined by Michael Kranz, director of engineering at the ACLU, for a deep dive on how we can protect our privacy and civil rights in the modern digital age, where the line is between…
 </td>
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 16 Dec 2026 15:30 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 17 Dec 2026 04:01 WIB.</sub>
 
 <!-- NEWS:END -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261216" />
-  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261216" width="100%" alt="A snake eating this year's contribution squares" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261217" />
+  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261217" width="100%" alt="A snake eating this year's contribution squares" />
 </picture>
 
 <img src="./assets/footer-dark.svg?v=46385c42c0" width="100%" alt="Thanks for stopping by" />
