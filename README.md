@@ -10,77 +10,77 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=a66a5f6d6a" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=7bca8edb56" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=4e749ce802" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=77e678cc90" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=23a2f99dfa" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=5413acef4c" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328"><b>IP address retention by ISPs approved in Germany</b></a>
+<sub><code>HN</code>&nbsp; 20m ago</sub><br>
+<a href="https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking"><b>The Issue with Nvidia No One Is Talking About</b></a>
 <br><br>
-131 points and 75 comments on the Hacker News front page · bundestag.de
+5 points and 0 comments on the Hacker News front page · meidasplus.com
 </td>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 3h ago</sub><br>
-<a href="https://www.fredrin.com"><b>Show HN: Fredrin.com – The Multiplayer Software Factory</b></a>
+<sub><code>HN</code>&nbsp; 29m ago</sub><br>
+<a href="https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"><b>Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO</b></a>
 <br><br>
-27 points and 19 comments on the Hacker News front page · fredrin.com
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 4h ago</sub><br>
-<a href="https://stackoverflow.blog/2026/12/18/harnessing-the-cache/"><b>Harnessing the cache to make your favorite AI faster</b></a>
-<br><br>
-In this two part episode, Ryan chats with Joe Gershenson, head of agentic systems at OpenAI, and Matthew Ferrari and Phil Taye, members of the technical staff on the OpenAI inference team…
-</td>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 5h ago</sub><br>
-<a href="https://dev.to/gramli/a-year-in-a-galaxy-far-far-away-3cdj"><b>A Year in a Galaxy Far, Far Away...</b></a>
-<br><br>
-A long time ago, in a codebase far, far away... For fifteen years, a Jedi Knight had protected the...
+20 points and 1 comment on the Hacker News front page · reuters.com
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 11h ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 3h ago</sub><br>
+<a href="https://laravel-news.com/laravel-news-community?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel News Community: Share Laravel Packages and Tips</b></a>
+<br><br>
+Share packages, tutorials, and videos on Laravel News Community. Your votes and comments help choose the 20 links we feature in our weekly newsletter.
+</td>
+<td width="50%" valign="top">
+<sub><code>DEV</code>&nbsp; 3h ago</sub><br>
+<a href="https://dev.to/devengers/dev-opportunity-radar-30-100k-aws-amplify-competition-shopify-dev-degree-and-aaif-ambassador-59d7"><b>Dev Opportunity Radar #30: $100K AWS Amplify Competition, Shopify Dev Degree, and AAIF…</b></a>
+<br><br>
+TL;DR Welcome back to Dev Opportunity Radar 💙 This is a weekly series where I share opportunities,...
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>GITHUB</code>&nbsp; 5h ago</sub><br>
+<a href="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"><b>Adding custom CodeQL queries to Code Scanning</b></a>
+<br><br>
+Learn how to configure options in the advanced setup and add custom CodeQL queries.
+</td>
+<td width="50%" valign="top">
+<sub><code>DEV</code>&nbsp; 6h ago</sub><br>
+<a href="https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430"><b>AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told</b></a>
+<br><br>
+By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No complaints. No...
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>LARAVEL</code>&nbsp; 7h ago</sub><br>
+<a href="https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Fail Queued Notifications Without Retries in Laravel PHP</b></a>
+<br><br>
+Use the FailOnException middleware on queued notifications in Laravel PHP to stop retries on permanent errors and keep them for temporary ones.
+</td>
+<td width="50%" valign="top">
+<sub><code>FREECODECAMP</code>&nbsp; 20h ago</sub><br>
 <a href="https://www.freecodecamp.org/news/n8n-error-handling-and-retries/"><b>How to Handle Errors and Retries in n8n Workflows</b></a>
 <br><br>
 A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might…
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 13h ago</sub><br>
+<sub><code>GITHUB</code>&nbsp; 22h ago</sub><br>
 <a href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"><b>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</b></a>
 <br><br>
 Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 15h ago</sub><br>
-<a href="https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d"><b>How SynthID hides a watermark in AI text (and why it skips code)</b></a>
-<br><br>
-A couple of years ago you could catch AI images by counting fingers. Models got better, and people...
-</td>
-<td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 22h ago</sub><br>
-<a href="https://laravel-news.com/laravel-ai-interrupted-streams?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Handling Interrupted Streams in the Laravel AI SDK</b></a>
-<br><br>
-Keep partial replies visible when an AI stream cuts out. Build a Laravel chat that marks interrupted Claude replies and test it with Http::fake().
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 22h ago</sub><br>
-<a href="https://laravel-news.com/laravel-assert-batched-jobs?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Test Batched Jobs in Laravel PHP With assertBatchedJob()</b></a>
-<br><br>
-Use Bus::assertBatchedJob() in Laravel PHP to test which jobs were batched, how many, and with what data, without reading the batch by index.
 </td>
 <td width="50%" valign="top">
 <sub><code>FREECODECAMP</code>&nbsp; 1d ago</sub><br>
@@ -91,27 +91,27 @@ Contributor Cohorts are freeCodeCamp's new program for people who want to start 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>NEXT.JS</code>&nbsp; 1d ago</sub><br>
+<sub><code>NEXT.JS</code>&nbsp; 2d ago</sub><br>
 <a href="https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack"><b>Deprecating webpack support as Next.js moves to Turbopack</b></a>
 <br><br>
 Next.js 17 will remove webpack support in early 2027, making Turbopack the sole bundler in Next.js. Next.js 16 LTS is extended through late 2028.
 </td>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 1d ago</sub><br>
-<a href="https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"><b>How to use evals to make GitHub Copilot more effective</b></a>
+<sub><code>NEXT.JS</code>&nbsp; 3d ago</sub><br>
+<a href="https://nextjs.org/blog/december-2026-security-release"><b>December 2026 Security Release</b></a>
 <br><br>
-This step-by-step guide will help you make and improve the skills you use every day.
+The December 2026 security release for Next.js is now available
 </td>
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 18 Dec 2026 19:40 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp. Refreshed automatically — last run 19 Dec 2026 04:57 WIB.</sub>
 
 <!-- NEWS:END -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261218" />
-  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261218" width="100%" alt="A snake eating this year's contribution squares" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261219" />
+  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261219" width="100%" alt="A snake eating this year's contribution squares" />
 </picture>
 
 <img src="./assets/footer-dark.svg?v=46385c42c0" width="100%" alt="Thanks for stopping by" />
