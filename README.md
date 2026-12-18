@@ -10,38 +10,52 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=69cbb4f65c" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=a66a5f6d6a" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=1c16aa4cec" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=4e749ce802" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=0180797f86" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=23a2f99dfa" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 21m ago</sub><br>
-<a href="https://meet.hn"><b>The Hacker News community in your city</b></a>
+<sub><code>HN</code>&nbsp; 1h ago</sub><br>
+<a href="https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328"><b>IP address retention by ISPs approved in Germany</b></a>
 <br><br>
-4 points and 0 comments on the Hacker News front page · meet.hn
+131 points and 75 comments on the Hacker News front page · bundestag.de
 </td>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 45m ago</sub><br>
-<a href="https://www.gr.inc/releases/relic"><b>Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999</b></a>
+<sub><code>HN</code>&nbsp; 3h ago</sub><br>
+<a href="https://www.fredrin.com"><b>Show HN: Fredrin.com – The Multiplayer Software Factory</b></a>
 <br><br>
-6 points and 2 comments on the Hacker News front page · gr.inc
+27 points and 19 comments on the Hacker News front page · fredrin.com
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 3h ago</sub><br>
+<sub><code>STACKOVERFLOW</code>&nbsp; 4h ago</sub><br>
+<a href="https://stackoverflow.blog/2026/12/18/harnessing-the-cache/"><b>Harnessing the cache to make your favorite AI faster</b></a>
+<br><br>
+In this two part episode, Ryan chats with Joe Gershenson, head of agentic systems at OpenAI, and Matthew Ferrari and Phil Taye, members of the technical staff on the OpenAI inference team…
+</td>
+<td width="50%" valign="top">
+<sub><code>DEV</code>&nbsp; 5h ago</sub><br>
+<a href="https://dev.to/gramli/a-year-in-a-galaxy-far-far-away-3cdj"><b>A Year in a Galaxy Far, Far Away...</b></a>
+<br><br>
+A long time ago, in a codebase far, far away... For fifteen years, a Jedi Knight had protected the...
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>FREECODECAMP</code>&nbsp; 11h ago</sub><br>
 <a href="https://www.freecodecamp.org/news/n8n-error-handling-and-retries/"><b>How to Handle Errors and Retries in n8n Workflows</b></a>
 <br><br>
 A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might…
 </td>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 5h ago</sub><br>
+<sub><code>GITHUB</code>&nbsp; 13h ago</sub><br>
 <a href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"><b>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</b></a>
 <br><br>
 Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.
@@ -49,63 +63,49 @@ Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusi
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 7h ago</sub><br>
+<sub><code>DEV</code>&nbsp; 15h ago</sub><br>
 <a href="https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d"><b>How SynthID hides a watermark in AI text (and why it skips code)</b></a>
 <br><br>
 A couple of years ago you could catch AI images by counting fingers. Models got better, and people...
 </td>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 10h ago</sub><br>
-<a href="https://dev.to/devengers/vanishing-into-a-meme-blog-coming-out-with-a-career-my-dev-origin-story-lmf"><b>Vanishing Into a Meme Blog, Coming Out With a Career: My DEV Origin Story</b></a>
-<br><br>
-Very few life-changing arcs start with someone clicking on a programming meme in their Google Feed...
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 15h ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 22h ago</sub><br>
 <a href="https://laravel-news.com/laravel-ai-interrupted-streams?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Handling Interrupted Streams in the Laravel AI SDK</b></a>
 <br><br>
 Keep partial replies visible when an AI stream cuts out. Build a Laravel chat that marks interrupted Claude replies and test it with Http::fake().
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 15h ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 22h ago</sub><br>
 <a href="https://laravel-news.com/laravel-assert-batched-jobs?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Test Batched Jobs in Laravel PHP With assertBatchedJob()</b></a>
 <br><br>
 Use Bus::assertBatchedJob() in Laravel PHP to test which jobs were batched, how many, and with what data, without reading the batch by index.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <sub><code>FREECODECAMP</code>&nbsp; 1d ago</sub><br>
 <a href="https://www.freecodecamp.org/news/introducing-contributor-cohorts/"><b>Introducing Contributor Cohorts</b></a>
 <br><br>
 Contributor Cohorts are freeCodeCamp's new program for people who want to start contributing to our codebase, and eventually grow into long-term collaborators. Over 12 weeks, you'll get…
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <sub><code>NEXT.JS</code>&nbsp; 1d ago</sub><br>
 <a href="https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack"><b>Deprecating webpack support as Next.js moves to Turbopack</b></a>
 <br><br>
 Next.js 17 will remove webpack support in early 2027, making Turbopack the sole bundler in Next.js. Next.js 16 LTS is extended through late 2028.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <sub><code>GITHUB</code>&nbsp; 1d ago</sub><br>
 <a href="https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"><b>How to use evals to make GitHub Copilot more effective</b></a>
 <br><br>
 This step-by-step guide will help you make and improve the skills you use every day.
 </td>
-<td width="50%" valign="top">
-<sub><code>NEXT.JS</code>&nbsp; 2d ago</sub><br>
-<a href="https://nextjs.org/blog/december-2026-security-release"><b>December 2026 Security Release</b></a>
-<br><br>
-The December 2026 security release for Next.js is now available
-</td>
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp. Refreshed automatically — last run 18 Dec 2026 12:17 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 18 Dec 2026 19:40 WIB.</sub>
 
 <!-- NEWS:END -->
 
