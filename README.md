@@ -10,52 +10,52 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=216433f1ca" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=55eb92c866" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=aaee1df576" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=dc35440b81" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=94c1afe2a8" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=b7b4a03c5a" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 3h ago</sub><br>
-<a href="https://news.ycombinator.com/item?id=50962809"><b>Wix refunded my com domain transfer, locked my account, and now claims ownership</b></a>
+<sub><code>HN</code>&nbsp; 43m ago</sub><br>
+<a href="https://emreed.net/LowTech_Directory"><b>Low Tech Webring Directory</b></a>
 <br><br>
-I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on…
+14 points and 2 comments on the Hacker News front page · emreed.net
 </td>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 4h ago</sub><br>
-<a href="https://mlnews.fyi/"><b>Show HN: ML News – Hacker News for machine learning related content</b></a>
+<sub><code>HN</code>&nbsp; 45m ago</sub><br>
+<a href="https://github.com/the-shop/mitnc"><b>Mitnc – MIT for everyone except Anthropic license</b></a>
 <br><br>
-I'm learning ML at the moment + having fun creating &quot;news&quot; sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi ). ML News (…
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 11h ago</sub><br>
-<a href="https://dev.to/necoz/beyond-the-code-revisiting-problem-solving-fundamentals-in-the-age-of-ai-57o9"><b>Beyond the Code: Revisiting Problem-Solving Fundamentals in the Age of AI</b></a>
-<br><br>
-In my previous Advent of Code post, I shared some of the Python concepts and lessons I encountered...
-</td>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 13h ago</sub><br>
-<a href="https://dev.to/necoz/billy-debug-a-game-born-from-a-typo-1dpc"><b>Billy Debug: a game born from a typo</b></a>
-<br><br>
-I wanted to write BeeLadybug and wrote billydebug instead. That mistake became a game, the child of BeeEngine and BeeLadybug.
+175 points and 42 comments on the Hacker News front page · github.com
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 14h ago</sub><br>
+<sub><code>DEV</code>&nbsp; 3h ago</sub><br>
+<a href="https://dev.to/itsugo/leaving-a-good-enough-job-is-weirdly-harder-than-leaving-a-bad-one-4chg"><b>Leaving a &quot;Good Enough&quot; Job Is Weirdly Harder Than Leaving a Bad One</b></a>
+<br><br>
+Everyone talks about getting out of your comfort zone, but nobody really talks about how weird that...
+</td>
+<td width="50%" valign="top">
+<sub><code>DEV</code>&nbsp; 5h ago</sub><br>
+<a href="https://dev.to/csm18/cpm-a-cargo-like-build-tool-for-c-7ml"><b>CPM - A Cargo Like Build Tool For C</b></a>
+<br><br>
+CPM stands for C Projects Manager. Link to repo Link to Tutorial I tried my best to understand and...
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>FREECODECAMP</code>&nbsp; 19h ago</sub><br>
 <a href="https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/"><b>Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js</b></a>
 <br><br>
 Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again…
 </td>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 14h ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 19h ago</sub><br>
 <a href="https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/"><b>Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core</b></a>
 <br><br>
 In this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring…
@@ -63,13 +63,13 @@ In this article, you'll learn how to build a secure enterprise web application u
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 17h ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 22h ago</sub><br>
 <a href="https://laravel-news.com/laravel-news-community?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel News Community: Share Laravel Packages and Tips</b></a>
 <br><br>
 Share packages, tutorials, and videos on Laravel News Community. Your votes and comments help choose the 20 links we feature in our weekly newsletter.
 </td>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 19h ago</sub><br>
+<sub><code>GITHUB</code>&nbsp; 1d ago</sub><br>
 <a href="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"><b>Adding custom CodeQL queries to Code Scanning</b></a>
 <br><br>
 Learn how to configure options in the advanced setup and add custom CodeQL queries.
@@ -77,7 +77,7 @@ Learn how to configure options in the advanced setup and add custom CodeQL queri
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 21h ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 1d ago</sub><br>
 <a href="https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Fail Queued Notifications Without Retries in Laravel PHP</b></a>
 <br><br>
 Use the FailOnException middleware on queued notifications in Laravel PHP to stop retries on permanent errors and keep them for temporary ones.
@@ -105,13 +105,13 @@ The December 2026 security release for Next.js is now available
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp. Refreshed automatically — last run 19 Dec 2026 18:59 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp. Refreshed automatically — last run 20 Dec 2026 00:00 WIB.</sub>
 
 <!-- NEWS:END -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261219" />
-  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261219" width="100%" alt="A snake eating this year's contribution squares" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261220" />
+  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261220" width="100%" alt="A snake eating this year's contribution squares" />
 </picture>
 
 <img src="./assets/footer-dark.svg?v=46385c42c0" width="100%" alt="Thanks for stopping by" />
