@@ -10,38 +10,38 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=55eb92c866" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=a690a0024d" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=dc35440b81" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=749a57ebed" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=b7b4a03c5a" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=16d6e0c477" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 43m ago</sub><br>
-<a href="https://emreed.net/LowTech_Directory"><b>Low Tech Webring Directory</b></a>
+<sub><code>HN</code>&nbsp; 1h ago</sub><br>
+<a href="https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/"><b>License plate cameras appear to violate Pennsylvania law against surveillance</b></a>
 <br><br>
-14 points and 2 comments on the Hacker News front page · emreed.net
+64 points and 16 comments on the Hacker News front page · mcall.com
 </td>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 45m ago</sub><br>
-<a href="https://github.com/the-shop/mitnc"><b>Mitnc – MIT for everyone except Anthropic license</b></a>
+<sub><code>HN</code>&nbsp; 1h ago</sub><br>
+<a href="https://news.ycombinator.com/item?id=50968901"><b>Tell HN: LinkedIn is resorting to fraud to sell premium</b></a>
 <br><br>
-175 points and 42 comments on the Hacker News front page · github.com
+I offer &quot;services&quot; - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You…
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 3h ago</sub><br>
+<sub><code>DEV</code>&nbsp; 7h ago</sub><br>
 <a href="https://dev.to/itsugo/leaving-a-good-enough-job-is-weirdly-harder-than-leaving-a-bad-one-4chg"><b>Leaving a &quot;Good Enough&quot; Job Is Weirdly Harder Than Leaving a Bad One</b></a>
 <br><br>
 Everyone talks about getting out of your comfort zone, but nobody really talks about how weird that...
 </td>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 5h ago</sub><br>
+<sub><code>DEV</code>&nbsp; 9h ago</sub><br>
 <a href="https://dev.to/csm18/cpm-a-cargo-like-build-tool-for-c-7ml"><b>CPM - A Cargo Like Build Tool For C</b></a>
 <br><br>
 CPM stands for C Projects Manager. Link to repo Link to Tutorial I tried my best to understand and...
@@ -49,13 +49,13 @@ CPM stands for C Projects Manager. Link to repo Link to Tutorial I tried my best
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 19h ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 23h ago</sub><br>
 <a href="https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/"><b>Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js</b></a>
 <br><br>
 Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again…
 </td>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 19h ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 23h ago</sub><br>
 <a href="https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/"><b>Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core</b></a>
 <br><br>
 In this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring…
@@ -63,7 +63,7 @@ In this article, you'll learn how to build a secure enterprise web application u
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 22h ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 1d ago</sub><br>
 <a href="https://laravel-news.com/laravel-news-community?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel News Community: Share Laravel Packages and Tips</b></a>
 <br><br>
 Share packages, tutorials, and videos on Laravel News Community. Your votes and comments help choose the 20 links we feature in our weekly newsletter.
@@ -91,13 +91,13 @@ Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusi
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>NEXT.JS</code>&nbsp; 2d ago</sub><br>
+<sub><code>NEXT.JS</code>&nbsp; 3d ago</sub><br>
 <a href="https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack"><b>Deprecating webpack support as Next.js moves to Turbopack</b></a>
 <br><br>
 Next.js 17 will remove webpack support in early 2027, making Turbopack the sole bundler in Next.js. Next.js 16 LTS is extended through late 2028.
 </td>
 <td width="50%" valign="top">
-<sub><code>NEXT.JS</code>&nbsp; 3d ago</sub><br>
+<sub><code>NEXT.JS</code>&nbsp; 4d ago</sub><br>
 <a href="https://nextjs.org/blog/december-2026-security-release"><b>December 2026 Security Release</b></a>
 <br><br>
 The December 2026 security release for Next.js is now available
@@ -105,7 +105,7 @@ The December 2026 security release for Next.js is now available
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp. Refreshed automatically — last run 20 Dec 2026 00:00 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp. Refreshed automatically — last run 20 Dec 2026 04:14 WIB.</sub>
 
 <!-- NEWS:END -->
 
