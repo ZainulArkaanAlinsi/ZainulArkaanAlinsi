@@ -10,41 +10,41 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=02e9ecb06b" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=00471de9af" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=096c9b5872" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=9d65da3a97" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=0bcb77903e" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=b0e90022a2" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 35m ago</sub><br>
-<a href="https://dev.to/necoz/welcome-to-our-new-necoz-secret-home-52f1"><b>Welcome to Our New Necoz Secret Home!! 🏠🐈🎉</b></a>
+<sub><code>HN</code>&nbsp; 37m ago</sub><br>
+<a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"><b>It's already too late</b></a>
 <br><br>
-Hoi hoi! 😸 Remember our little housing problem? Too many cats. Not enough space. Very crowded UFO...
+109 points and 41 comments on the Hacker News front page · geohot.github.io
 </td>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 56m ago</sub><br>
-<a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"><b>Cloudflare blocks users who try to avoid being fingerprinted</b></a>
+<sub><code>HN</code>&nbsp; 1h ago</sub><br>
+<a href="https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf"><b>The free-energy principle: a unified brain theory? (2010) [pdf]</b></a>
 <br><br>
-40 points and 12 comments on the Hacker News front page · lemmy.ml
+20 points and 1 comment on the Hacker News front page · uab.edu
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388"><b>US found forever chemicals, sewage sludge in milk, beef; downplayed risk</b></a>
+<sub><code>DEV</code>&nbsp; 3h ago</sub><br>
+<a href="https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf"><b>I got tired of my AI chatbot either knowing too much or too little about my project</b></a>
 <br><br>
-20 points and 3 comments on the Hacker News front page · apnews.com
+So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...
 </td>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 2h ago</sub><br>
-<a href="https://dev.to/james_anderson_h/5-tools-that-helped-me-stop-reaching-for-my-phone-between-builds-fal"><b>5 tools that helped me stop reaching for my phone between builds</b></a>
+<sub><code>DEV</code>&nbsp; 6h ago</sub><br>
+<a href="https://dev.to/akhourianmolkumar/whats-the-biggest-project-youve-ever-built-based-on-lines-of-code-loc-2mii"><b>What's the biggest project you've ever built based on Lines of Code (LOC)?</b></a>
 <br><br>
-You know the moment. You hit run, the build takes 40 seconds, and your hand is already on your phone....
+Mine is sitting at 16,004 lines. 👀 And it's not a website, an API wrapper, or another basic CRUD...
 </td>
 </tr>
 <tr>
@@ -69,7 +69,7 @@ In this article, you'll learn how to build a secure enterprise web application u
 Share packages, tutorials, and videos on Laravel News Community. Your votes and comments help choose the 20 links we feature in our weekly newsletter.
 </td>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 1d ago</sub><br>
+<sub><code>GITHUB</code>&nbsp; 2d ago</sub><br>
 <a href="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"><b>Adding custom CodeQL queries to Code Scanning</b></a>
 <br><br>
 Learn how to configure options in the advanced setup and add custom CodeQL queries.
@@ -77,7 +77,7 @@ Learn how to configure options in the advanced setup and add custom CodeQL queri
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 1d ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 2d ago</sub><br>
 <a href="https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Fail Queued Notifications Without Retries in Laravel PHP</b></a>
 <br><br>
 Use the FailOnException middleware on queued notifications in Laravel PHP to stop retries on permanent errors and keep them for temporary ones.
@@ -105,13 +105,13 @@ The December 2026 security release for Next.js is now available
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp. Refreshed automatically — last run 20 Dec 2026 19:10 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp. Refreshed automatically — last run 21 Dec 2026 00:18 WIB.</sub>
 
 <!-- NEWS:END -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261220" />
-  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261220" width="100%" alt="A snake eating this year's contribution squares" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261221" />
+  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261221" width="100%" alt="A snake eating this year's contribution squares" />
 </picture>
 
 <img src="./assets/footer-dark.svg?v=46385c42c0" width="100%" alt="Thanks for stopping by" />
