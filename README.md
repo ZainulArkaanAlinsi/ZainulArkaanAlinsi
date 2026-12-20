@@ -10,41 +10,41 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=c8f9feab42" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=02e9ecb06b" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=8512e08aa0" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=096c9b5872" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=9c23546b57" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=0bcb77903e" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"><b>AMD's Venice SoC: Navigating the Data Canals</b></a>
+<sub><code>DEV</code>&nbsp; 35m ago</sub><br>
+<a href="https://dev.to/necoz/welcome-to-our-new-necoz-secret-home-52f1"><b>Welcome to Our New Necoz Secret Home!! 🏠🐈🎉</b></a>
 <br><br>
-16 points and 0 comments on the Hacker News front page · chipsandcheese.com
+Hoi hoi! 😸 Remember our little housing problem? Too many cats. Not enough space. Very crowded UFO...
 </td>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 2h ago</sub><br>
-<a href="https://compute.cheap/models/deepseek-v4-1-flash"><b>Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s</b></a>
+<sub><code>HN</code>&nbsp; 56m ago</sub><br>
+<a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"><b>Cloudflare blocks users who try to avoid being fingerprinted</b></a>
 <br><br>
-92 points and 35 comments on the Hacker News front page · compute.cheap
+40 points and 12 comments on the Hacker News front page · lemmy.ml
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 10h ago</sub><br>
-<a href="https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00"><b>Can you prove why your AI declined a customer?</b></a>
+<sub><code>HN</code>&nbsp; 1h ago</sub><br>
+<a href="https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388"><b>US found forever chemicals, sewage sludge in milk, beef; downplayed risk</b></a>
 <br><br>
-If your product uses AI to make a decision about a person, write down why it made that decision at...
+20 points and 3 comments on the Hacker News front page · apnews.com
 </td>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 15h ago</sub><br>
-<a href="https://dev.to/itsugo/leaving-a-good-enough-job-is-weirdly-harder-than-leaving-a-bad-one-4chg"><b>Leaving a &quot;Good Enough&quot; Job Is Weirdly Harder Than Leaving a Bad One</b></a>
+<sub><code>DEV</code>&nbsp; 2h ago</sub><br>
+<a href="https://dev.to/james_anderson_h/5-tools-that-helped-me-stop-reaching-for-my-phone-between-builds-fal"><b>5 tools that helped me stop reaching for my phone between builds</b></a>
 <br><br>
-Everyone talks about getting out of your comfort zone, but nobody really talks about how weird that...
+You know the moment. You hit run, the build takes 40 seconds, and your hand is already on your phone....
 </td>
 </tr>
 <tr>
@@ -105,7 +105,7 @@ The December 2026 security release for Next.js is now available
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp. Refreshed automatically — last run 20 Dec 2026 11:56 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp. Refreshed automatically — last run 20 Dec 2026 19:10 WIB.</sub>
 
 <!-- NEWS:END -->
 
