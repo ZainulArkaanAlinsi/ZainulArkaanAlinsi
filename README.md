@@ -10,41 +10,41 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=00471de9af" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=73c1703879" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=9d65da3a97" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=0acb6f1ebf" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=b0e90022a2" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=6fcc5e8154" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 37m ago</sub><br>
-<a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"><b>It's already too late</b></a>
+<sub><code>HN</code>&nbsp; 40m ago</sub><br>
+<a href="https://github.com/wojfil/iskierka"><b>Iskierka – programming language for synthetic data generation</b></a>
 <br><br>
-109 points and 41 comments on the Hacker News front page · geohot.github.io
+7 points and 0 comments on the Hacker News front page · github.com
 </td>
 <td width="50%" valign="top">
 <sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf"><b>The free-energy principle: a unified brain theory? (2010) [pdf]</b></a>
+<a href="https://paul.koeck.dev/writeups/gemini-chat-titles"><b>I Got a Live Feed of Everyone's Gemini Chat Titles</b></a>
 <br><br>
-20 points and 1 comment on the Hacker News front page · uab.edu
+76 points and 18 comments on the Hacker News front page · paul.koeck.dev
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <sub><code>DEV</code>&nbsp; 3h ago</sub><br>
+<a href="https://dev.to/hemapriya_kanagala/dev-pet-corner-11-show-us-your-pets-1mn5"><b>🐾 DEV Pet Corner #11: Show Us Your Pets!</b></a>
+<br><br>
+TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...
+</td>
+<td width="50%" valign="top">
+<sub><code>DEV</code>&nbsp; 7h ago</sub><br>
 <a href="https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf"><b>I got tired of my AI chatbot either knowing too much or too little about my project</b></a>
 <br><br>
 So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...
-</td>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 6h ago</sub><br>
-<a href="https://dev.to/akhourianmolkumar/whats-the-biggest-project-youve-ever-built-based-on-lines-of-code-loc-2mii"><b>What's the biggest project you've ever built based on Lines of Code (LOC)?</b></a>
-<br><br>
-Mine is sitting at 16,004 lines. 👀 And it's not a website, an API wrapper, or another basic CRUD...
 </td>
 </tr>
 <tr>
@@ -63,7 +63,7 @@ In this article, you'll learn how to build a secure enterprise web application u
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 1d ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 2d ago</sub><br>
 <a href="https://laravel-news.com/laravel-news-community?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel News Community: Share Laravel Packages and Tips</b></a>
 <br><br>
 Share packages, tutorials, and videos on Laravel News Community. Your votes and comments help choose the 20 links we feature in our weekly newsletter.
@@ -91,13 +91,13 @@ Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusi
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>NEXT.JS</code>&nbsp; 3d ago</sub><br>
+<sub><code>NEXT.JS</code>&nbsp; 4d ago</sub><br>
 <a href="https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack"><b>Deprecating webpack support as Next.js moves to Turbopack</b></a>
 <br><br>
 Next.js 17 will remove webpack support in early 2027, making Turbopack the sole bundler in Next.js. Next.js 16 LTS is extended through late 2028.
 </td>
 <td width="50%" valign="top">
-<sub><code>NEXT.JS</code>&nbsp; 4d ago</sub><br>
+<sub><code>NEXT.JS</code>&nbsp; 5d ago</sub><br>
 <a href="https://nextjs.org/blog/december-2026-security-release"><b>December 2026 Security Release</b></a>
 <br><br>
 The December 2026 security release for Next.js is now available
@@ -105,7 +105,7 @@ The December 2026 security release for Next.js is now available
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp. Refreshed automatically — last run 21 Dec 2026 00:18 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp. Refreshed automatically — last run 21 Dec 2026 04:34 WIB.</sub>
 
 <!-- NEWS:END -->
 
