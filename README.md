@@ -10,11 +10,11 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=a690a0024d" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=c8f9feab42" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=749a57ebed" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=8512e08aa0" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=16d6e0c477" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=9c23546b57" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
@@ -22,40 +22,40 @@
 <tr>
 <td width="50%" valign="top">
 <sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/"><b>License plate cameras appear to violate Pennsylvania law against surveillance</b></a>
+<a href="https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"><b>AMD's Venice SoC: Navigating the Data Canals</b></a>
 <br><br>
-64 points and 16 comments on the Hacker News front page · mcall.com
+16 points and 0 comments on the Hacker News front page · chipsandcheese.com
 </td>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://news.ycombinator.com/item?id=50968901"><b>Tell HN: LinkedIn is resorting to fraud to sell premium</b></a>
+<sub><code>HN</code>&nbsp; 2h ago</sub><br>
+<a href="https://compute.cheap/models/deepseek-v4-1-flash"><b>Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s</b></a>
 <br><br>
-I offer &quot;services&quot; - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You…
+92 points and 35 comments on the Hacker News front page · compute.cheap
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 7h ago</sub><br>
+<sub><code>DEV</code>&nbsp; 10h ago</sub><br>
+<a href="https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00"><b>Can you prove why your AI declined a customer?</b></a>
+<br><br>
+If your product uses AI to make a decision about a person, write down why it made that decision at...
+</td>
+<td width="50%" valign="top">
+<sub><code>DEV</code>&nbsp; 15h ago</sub><br>
 <a href="https://dev.to/itsugo/leaving-a-good-enough-job-is-weirdly-harder-than-leaving-a-bad-one-4chg"><b>Leaving a &quot;Good Enough&quot; Job Is Weirdly Harder Than Leaving a Bad One</b></a>
 <br><br>
 Everyone talks about getting out of your comfort zone, but nobody really talks about how weird that...
 </td>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 9h ago</sub><br>
-<a href="https://dev.to/csm18/cpm-a-cargo-like-build-tool-for-c-7ml"><b>CPM - A Cargo Like Build Tool For C</b></a>
-<br><br>
-CPM stands for C Projects Manager. Link to repo Link to Tutorial I tried my best to understand and...
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 23h ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 1d ago</sub><br>
 <a href="https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/"><b>Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js</b></a>
 <br><br>
 Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again…
 </td>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 23h ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 1d ago</sub><br>
 <a href="https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/"><b>Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core</b></a>
 <br><br>
 In this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring…
@@ -83,7 +83,7 @@ Learn how to configure options in the advanced setup and add custom CodeQL queri
 Use the FailOnException middleware on queued notifications in Laravel PHP to stop retries on permanent errors and keep them for temporary ones.
 </td>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 1d ago</sub><br>
+<sub><code>GITHUB</code>&nbsp; 2d ago</sub><br>
 <a href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"><b>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</b></a>
 <br><br>
 Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.
@@ -105,7 +105,7 @@ The December 2026 security release for Next.js is now available
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp. Refreshed automatically — last run 20 Dec 2026 04:14 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp. Refreshed automatically — last run 20 Dec 2026 11:56 WIB.</sub>
 
 <!-- NEWS:END -->
 
