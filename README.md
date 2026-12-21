@@ -10,77 +10,77 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=518446e37a" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=941621214e" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=9c912e827f" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=3303e6159e" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=ba7dc1518e" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=bf086512bf" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 2h ago</sub><br>
-<a href="https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661"><b>Multiple Bangladeshi banks suspend digital services to address cyberattack risks</b></a>
+<sub><code>DEV</code>&nbsp; 20m ago</sub><br>
+<a href="https://dev.to/ben/meme-monday-278h"><b>Meme Monday</b></a>
 <br><br>
-54 points and 41 comments on the Hacker News front page · tbsnews.net
+Meme Monday! Today's cover image comes from the last thread. DEV is an inclusive space! Humor in...
 </td>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 2h ago</sub><br>
-<a href="https://twitter.com/macintogdev/status/2134722652149358923"><b>Anthropic designed Rattle to prevent ML research</b></a>
+<sub><code>DEV</code>&nbsp; 31m ago</sub><br>
+<a href="https://dev.to/gde/before-blaming-a-docker-sandbox-policy-count-the-requests-that-arrived-1n62"><b>Before Blaming a Docker Sandbox Policy, Count the Requests That Arrived</b></a>
 <br><br>
-135 points and 49 comments on the Hacker News front page · twitter.com
+The client reported that it could not reach the receipt service. The service's counter stayed at one....
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 2h ago</sub><br>
+<sub><code>HN</code>&nbsp; 40m ago</sub><br>
+<a href="https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"><b>A Protein-Folding Expert Would Like a Word with Mathematicians</b></a>
+<br><br>
+27 points and 0 comments on the Hacker News front page · quantamagazine.org
+</td>
+<td width="50%" valign="top">
+<sub><code>HN</code>&nbsp; 45m ago</sub><br>
+<a href="https://www.darktable.org/2026/12/darktable-5.8.0-released/"><b>Darktable 5.8.0 Released</b></a>
+<br><br>
+19 points and 4 comments on the Hacker News front page · darktable.org
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>LARAVEL</code>&nbsp; 1h ago</sub><br>
+<a href="https://laravel-news.com/laravel-rust-watchlist-sign-in?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Protect Your Laravel Rust Watchlist with Sign-In (Part 3)</b></a>
+<br><br>
+Add session sign-in to a Laravel Rust watchlist. Keep releases public, protect the add and remove routes, and test both guest and signed-in access.
+</td>
+<td width="50%" valign="top">
+<sub><code>FREECODECAMP</code>&nbsp; 12h ago</sub><br>
 <a href="https://www.freecodecamp.org/news/how-to-add-picture-in-picture-to-a-flutter-video-call-on-android-and-ios/"><b>How to Add Picture-in-Picture to a Flutter Video Call on Android and iOS</b></a>
 <br><br>
 Picture-in-picture (PiP) lets users keep watching a video call in a small floating window when they switch to another app. It's a modern feature that people have come to expect in any…
 </td>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 11h ago</sub><br>
-<a href="https://dev.to/hemapriya_kanagala/dev-pet-corner-11-show-us-your-pets-1mn5"><b>🐾 DEV Pet Corner #11: Show Us Your Pets!</b></a>
-<br><br>
-TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...
-</td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 15h ago</sub><br>
-<a href="https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf"><b>I got tired of my AI chatbot either knowing too much or too little about my project</b></a>
-<br><br>
-So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...
-</td>
 <td width="50%" valign="top">
 <sub><code>FREECODECAMP</code>&nbsp; 2d ago</sub><br>
 <a href="https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/"><b>Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js</b></a>
 <br><br>
 Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again…
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <sub><code>LARAVEL</code>&nbsp; 2d ago</sub><br>
 <a href="https://laravel-news.com/laravel-news-community?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel News Community: Share Laravel Packages and Tips</b></a>
 <br><br>
 Share packages, tutorials, and videos on Laravel News Community. Your votes and comments help choose the 20 links we feature in our weekly newsletter.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <sub><code>GITHUB</code>&nbsp; 2d ago</sub><br>
 <a href="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"><b>Adding custom CodeQL queries to Code Scanning</b></a>
 <br><br>
 Learn how to configure options in the advanced setup and add custom CodeQL queries.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 2d ago</sub><br>
-<a href="https://laravel-news.com/laravel-fail-queued-notifications?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Fail Queued Notifications Without Retries in Laravel PHP</b></a>
-<br><br>
-Use the FailOnException middleware on queued notifications in Laravel PHP to stop retries on permanent errors and keep them for temporary ones.
 </td>
 <td width="50%" valign="top">
 <sub><code>GITHUB</code>&nbsp; 3d ago</sub><br>
@@ -105,7 +105,7 @@ The December 2026 security release for Next.js is now available
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp. Refreshed automatically — last run 21 Dec 2026 12:35 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp. Refreshed automatically — last run 21 Dec 2026 22:11 WIB.</sub>
 
 <!-- NEWS:END -->
 
