@@ -10,52 +10,80 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=3ada1a39f1" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=4525313996" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=88f8442a96" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=770d12e7a0" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=f05210933a" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=87de62f6d9" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 48m ago</sub><br>
-<a href="https://github.com/apple/container"><b>Apple Container</b></a>
+<sub><code>DEV</code>&nbsp; 9m ago</sub><br>
+<a href="https://dev.to/codenewbie/has-an-api-key-ever-cost-you-29bp"><b>Has an API Key Ever Cost You?</b></a>
 <br><br>
-19 points and 4 comments on the Hacker News front page · github.com
+Hi friends! 👋 Raise your hand if you've ever opened a bill from an AI tool or a cloud service and...
 </td>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 56m ago</sub><br>
-<a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"><b>Opus 5.6 can't write a tokenizer</b></a>
+<sub><code>LARAVEL</code>&nbsp; 12m ago</sub><br>
+<a href="https://laravel-news.com/pest-5-5-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Combined Coverage for Sharded Test Runs in Pest v5.5</b></a>
 <br><br>
-290 points and 65 comments on the Hacker News front page · claude.ai
+Pest v5.5.0 merges code coverage from sharded CI runs into one report, starts the slowest files first in parallel runs, and adds XML schema and float checks.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 5h ago</sub><br>
-<a href="https://dev.to/ben/im-going-on-parental-leave-41kg"><b>I'm going on parental leave</b></a>
+<sub><code>HN</code>&nbsp; 18m ago</sub><br>
+<a href="https://aurorasilicon.org/"><b>Linux on Apple Silicon M1-M6</b></a>
 <br><br>
-I'll be offline for a couple of months starting any day now. The rest of the team will be picking up...
+6 points and 3 comments on the Hacker News front page · aurorasilicon.org
 </td>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 7h ago</sub><br>
-<a href="https://blog.github.com/open-source/git/highlights-from-git-2-98/"><b>Highlights from Git 2.98</b></a>
+<sub><code>DEV</code>&nbsp; 28m ago</sub><br>
+<a href="https://dev.to/devengers/devengers-weekly-2-6-top-7-wins-early-access-pro-org-200-star-open-source-1md1"><b>DEVengers Weekly #2 | 6 Top 7 Wins, Early Access Pro Org &amp; 200-Star Open Source</b></a>
 <br><br>
-Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.
+DEVengers, Deploy! 🚀 Welcome to Issue #2 of DEVengers Weekly — our community-run digest spotlighting...
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>LOBSTERS</code>&nbsp; 1h ago</sub><br>
+<a href="https://youtu.be/Av0PQDVTP4A"><b>Literate Programming in the Large (2013)</b></a>
+<br><br>
+https://en.wikipedia.org/wiki/Axiom_(computer_algebra_system) Hard to find information about Tim Daly online, but he is on HN: https://news.ycombinator.com/user?id=daly Comments
+</td>
+<td width="50%" valign="top">
+<sub><code>HN</code>&nbsp; 2h ago</sub><br>
+<a href="https://www.vals.ai/research/hand-built-language-model"><b>A Language Model Built by Hand</b></a>
+<br><br>
+32 points and 5 comments on the Hacker News front page · vals.ai
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <sub><code>STACKOVERFLOW</code>&nbsp; 8h ago</sub><br>
-<a href="https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/"><b>Getting ready for 2026 results: A look back on Developer Survey findings</b></a>
+<a href="https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/"><b>Can physics fix your LLM's hallucinations?</b></a>
 <br><br>
-Before the new results drop, let's see what previous years looked like.
+Ryan chats with Kristopher Fuhr, Chief Operating Officer at HeyDonto, and Dr. Reza Nehzati, founder/Chief Science Officer/CTO of HeyDonto, about applying Data Field Theory (DFT) to create a…
 </td>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 8h ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 11h ago</sub><br>
+<a href="https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/"><b>How to Build a Typosquatting Checker for Your Domain in Python</b></a>
+<br><br>
+In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like…
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>GITHUB</code>&nbsp; 20h ago</sub><br>
+<a href="https://blog.github.com/open-source/git/highlights-from-git-2-98/"><b>Highlights from Git 2.98</b></a>
+<br><br>
+Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.
+</td>
+<td width="50%" valign="top">
+<sub><code>GITHUB</code>&nbsp; 21h ago</sub><br>
 <a href="https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"><b>These are the Copilot skills GitHub employees use every day</b></a>
 <br><br>
 Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.
@@ -63,49 +91,21 @@ Five GitHub employees share how they work, what they automate, and how you can b
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 9h ago</sub><br>
-<a href="https://dev.to/googlecloud/auditing-encrypted-vpc-traffic-with-vpc-flow-logs-encryptiondetails-and-jq-5flm"><b>Auditing encrypted VPC traffic with VPC Flow Logs encryption_details and jq</b></a>
-<br><br>
-Control-plane checks - like auditing Private Google Access settings, firewall rules, or Cloud NAT...
-</td>
-<td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 10h ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 23h ago</sub><br>
 <a href="https://laravel-news.com/laravel-rust-watchlist-sign-in?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Protect Your Laravel Rust Watchlist with Sign-In (Part 3)</b></a>
 <br><br>
 Add session sign-in to a Laravel Rust watchlist. Keep releases public, protect the add and remove routes, and test both guest and signed-in access.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 21h ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 1d ago</sub><br>
 <a href="https://www.freecodecamp.org/news/how-to-add-picture-in-picture-to-a-flutter-video-call-on-android-and-ios/"><b>How to Add Picture-in-Picture to a Flutter Video Call on Android and iOS</b></a>
 <br><br>
 Picture-in-picture (PiP) lets users keep watching a video call in a small floating window when they switch to another app. It's a modern feature that people have come to expect in any…
 </td>
-<td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 3d ago</sub><br>
-<a href="https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/"><b>Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js</b></a>
-<br><br>
-Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again…
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 3d ago</sub><br>
-<a href="https://laravel-news.com/laravel-news-community?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel News Community: Share Laravel Packages and Tips</b></a>
-<br><br>
-Share packages, tutorials, and videos on Laravel News Community. Your votes and comments help choose the 20 links we feature in our weekly newsletter.
-</td>
-<td width="50%" valign="top">
-<sub><code>NEXT.JS</code>&nbsp; 5d ago</sub><br>
-<a href="https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack"><b>Deprecating webpack support as Next.js moves to Turbopack</b></a>
-<br><br>
-Next.js 17 will remove webpack support in early 2027, making Turbopack the sole bundler in Next.js. Next.js 16 LTS is extended through late 2028.
-</td>
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 22 Dec 2026 07:31 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Lobsters · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 22 Dec 2026 20:57 WIB.</sub>
 
 <!-- NEWS:END -->
 
