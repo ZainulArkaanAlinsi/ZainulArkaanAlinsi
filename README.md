@@ -10,38 +10,38 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=16bd0032d7" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=20c8b0bb89" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=6dfdc466fa" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=67079015b3" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=e7ffb8be20" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=9a6fc133d1" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"><b>Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</b></a>
+<sub><code>HN</code>&nbsp; 25m ago</sub><br>
+<a href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"><b>Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</b></a>
 <br><br>
-21 points and 4 comments on the Hacker News front page · quantamagazine.org
+14 points and 0 comments on the Hacker News front page · notebookcheck.net
 </td>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://github.com/utmapp/UTM/releases/tag/v5.0.8"><b>UTM 5 brings snapshots and disposable VMs to Apple Virtualization</b></a>
+<sub><code>HN</code>&nbsp; 25m ago</sub><br>
+<a href="https://github.com/minimaxir/hacker-news-undocumented"><b>Undocumented Hacker News Features</b></a>
 <br><br>
-35 points and 1 comment on the Hacker News front page · github.com
+18 points and 7 comments on the Hacker News front page · github.com
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 5h ago</sub><br>
+<sub><code>DEV</code>&nbsp; 12h ago</sub><br>
 <a href="https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og"><b>I run four agents from four files. Here is every line of the setup.</b></a>
 <br><br>
 The complete tech-lead, developer, qa and documenter files, the setup commands, and the first ticket to run.
 </td>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 8h ago</sub><br>
+<sub><code>DEV</code>&nbsp; 16h ago</sub><br>
 <a href="https://dev.to/startupcafe/software-forged-in-fire-3cdl"><b>Software Forged in Fire</b></a>
 <br><br>
 I think there are very few developers as crazy as I am, developing their software by throwing it from...
@@ -49,13 +49,13 @@ I think there are very few developers as crazy as I am, developing their softwar
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 12h ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 19h ago</sub><br>
 <a href="https://laravel-news.com/laravel-rust-go-0-5-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel Rust and Go v0.5: Localization and Database Retries</b></a>
 <br><br>
 Laravel Rust and Laravel Go 0.5.0 add localization with JSON translation files, automatic retries for lost database connections, and IPv6 rate limits.
 </td>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 12h ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 20h ago</sub><br>
 <a href="https://laravel-news.com/laravel-rust-go-ai-sdk?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel Rust and Go AI SDKs: Agents, Tools, and Embeddings</b></a>
 <br><br>
 The Laravel AI SDK is now available for Laravel Rust and Laravel Go, with agents, tools, structured output, streaming, embeddings, and classification.
@@ -63,13 +63,13 @@ The Laravel AI SDK is now available for Laravel Rust and Laravel Go, with agents
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 13h ago</sub><br>
+<sub><code>GITHUB</code>&nbsp; 21h ago</sub><br>
 <a href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"><b>What if your data analytics agent can learn in between requests?</b></a>
 <br><br>
 This is a first step toward a self-improving analytics agent.
 </td>
 <td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 14h ago</sub><br>
+<sub><code>STACKOVERFLOW</code>&nbsp; 22h ago</sub><br>
 <a href="https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/"><b>Coding agents are giving everyone decision fatigue</b></a>
 <br><br>
 With much of a software engineer’s time moving from writing code to structuring prompts and reviewing code, the workday is getting denser and more intense. Can AI solve the problems it's…
@@ -105,7 +105,7 @@ Picture-in-picture (PiP) lets users keep watching a video call in a small floati
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 23 Dec 2026 12:57 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 23 Dec 2026 20:44 WIB.</sub>
 
 <!-- NEWS:END -->
 
