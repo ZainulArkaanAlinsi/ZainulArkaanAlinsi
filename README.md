@@ -10,38 +10,52 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=a89682b7f0" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=16bd0032d7" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=dcb3cf55a1" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=6dfdc466fa" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=3b49a29caf" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=e7ffb8be20" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 22m ago</sub><br>
-<a href="https://openai.com/index/openai-safety-cases-update/"><b>An update on OpenAI's approach to safety cases</b></a>
+<sub><code>HN</code>&nbsp; 1h ago</sub><br>
+<a href="https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"><b>Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</b></a>
 <br><br>
-9 points and 0 comments on the Hacker News front page · openai.com
+21 points and 4 comments on the Hacker News front page · quantamagazine.org
 </td>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 26m ago</sub><br>
-<a href="https://social.anoxinon.de/@Codeberg/117831508891479730"><b>Forgejo source repository compromised by disgruntled contributor</b></a>
+<sub><code>HN</code>&nbsp; 1h ago</sub><br>
+<a href="https://github.com/utmapp/UTM/releases/tag/v5.0.8"><b>UTM 5 brings snapshots and disposable VMs to Apple Virtualization</b></a>
 <br><br>
-8 points and 2 comments on the Hacker News front page · social.anoxinon.de
+35 points and 1 comment on the Hacker News front page · github.com
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 5h ago</sub><br>
+<sub><code>DEV</code>&nbsp; 5h ago</sub><br>
+<a href="https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og"><b>I run four agents from four files. Here is every line of the setup.</b></a>
+<br><br>
+The complete tech-lead, developer, qa and documenter files, the setup commands, and the first ticket to run.
+</td>
+<td width="50%" valign="top">
+<sub><code>DEV</code>&nbsp; 8h ago</sub><br>
+<a href="https://dev.to/startupcafe/software-forged-in-fire-3cdl"><b>Software Forged in Fire</b></a>
+<br><br>
+I think there are very few developers as crazy as I am, developing their software by throwing it from...
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>LARAVEL</code>&nbsp; 12h ago</sub><br>
 <a href="https://laravel-news.com/laravel-rust-go-0-5-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel Rust and Go v0.5: Localization and Database Retries</b></a>
 <br><br>
 Laravel Rust and Laravel Go 0.5.0 add localization with JSON translation files, automatic retries for lost database connections, and IPv6 rate limits.
 </td>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 5h ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 12h ago</sub><br>
 <a href="https://laravel-news.com/laravel-rust-go-ai-sdk?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel Rust and Go AI SDKs: Agents, Tools, and Embeddings</b></a>
 <br><br>
 The Laravel AI SDK is now available for Laravel Rust and Laravel Go, with agents, tools, structured output, streaming, embeddings, and classification.
@@ -49,41 +63,27 @@ The Laravel AI SDK is now available for Laravel Rust and Laravel Go, with agents
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 5h ago</sub><br>
-<a href="https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o"><b>Your AI Gift Agent Trusts the Product Page. That's the Vulnerability.</b></a>
-<br><br>
-A hidden div, a 24-line test, and the trust boundary I forgot to build between product data and my agent's instructions.
-</td>
-<td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 7h ago</sub><br>
+<sub><code>GITHUB</code>&nbsp; 13h ago</sub><br>
 <a href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"><b>What if your data analytics agent can learn in between requests?</b></a>
 <br><br>
 This is a first step toward a self-improving analytics agent.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 7h ago</sub><br>
+<sub><code>STACKOVERFLOW</code>&nbsp; 14h ago</sub><br>
 <a href="https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/"><b>Coding agents are giving everyone decision fatigue</b></a>
 <br><br>
 With much of a software engineer’s time moving from writing code to structuring prompts and reviewing code, the workday is getting denser and more intense. Can AI solve the problems it's…
 </td>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 9h ago</sub><br>
-<a href="https://dev.to/codenewbie/has-an-api-key-ever-cost-you-29bp"><b>Has an API Key Ever Cost You?</b></a>
-<br><br>
-Hi friends! 👋 Raise your hand if you've ever opened a bill from an AI tool or a cloud service and...
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 17h ago</sub><br>
+<sub><code>STACKOVERFLOW</code>&nbsp; 1d ago</sub><br>
 <a href="https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/"><b>Can physics fix your LLM's hallucinations?</b></a>
 <br><br>
 Ryan chats with Kristopher Fuhr, Chief Operating Officer at HeyDonto, and Dr. Reza Nehzati, founder/Chief Science Officer/CTO of HeyDonto, about applying Data Field Theory (DFT) to create a…
 </td>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 20h ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 1d ago</sub><br>
 <a href="https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/"><b>How to Build a Typosquatting Checker for Your Domain in Python</b></a>
 <br><br>
 In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like…
@@ -97,7 +97,7 @@ In May 2026, the FBI published a list of 36 fake domains made to look like the o
 Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.
 </td>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 1d ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 2d ago</sub><br>
 <a href="https://www.freecodecamp.org/news/how-to-add-picture-in-picture-to-a-flutter-video-call-on-android-and-ios/"><b>How to Add Picture-in-Picture to a Flutter Video Call on Android and iOS</b></a>
 <br><br>
 Picture-in-picture (PiP) lets users keep watching a video call in a small floating window when they switch to another app. It's a modern feature that people have come to expect in any…
@@ -105,7 +105,7 @@ Picture-in-picture (PiP) lets users keep watching a video call in a small floati
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 23 Dec 2026 06:02 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 23 Dec 2026 12:57 WIB.</sub>
 
 <!-- NEWS:END -->
 
