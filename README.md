@@ -10,108 +10,108 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=547422092f" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=0a78e10d62" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=5942b5a528" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=d97b0b4680" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=ea23a1c25d" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=8385ac095e" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 36m ago</sub><br>
-<a href="https://github.com/guilt/buse"><b>Show HN: BUSE – Block Devices in Userspace</b></a>
+<sub><code>HN</code>&nbsp; 34m ago</sub><br>
+<a href="https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf"><b>Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]</b></a>
 <br><br>
-3 points and 0 comments on the Hacker News front page · github.com
+73 points and 12 comments on the Hacker News front page · rockdesk.io
 </td>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://www.reddit.com/r/codex/s/Tgrc4tzo4a"><b>OpenAI has banned composing music in Codex</b></a>
+<sub><code>HN</code>&nbsp; 52m ago</sub><br>
+<a href="https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/"><b>Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation</b></a>
 <br><br>
-36 points and 6 comments on the Hacker News front page · reddit.com
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 12h ago</sub><br>
-<a href="https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m"><b>Three Years of Trust in an Imperfect Human–AI Working Relationship</b></a>
-<br><br>
-Three years of trust in a working relationship between an imperfect human and AI. Just the...
-</td>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 13h ago</sub><br>
-<a href="https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2"><b>A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts</b></a>
-<br><br>
-Built with GitHub Copilot Fusion. The third ghost reads your TODOs. TL;DR: I built A Gitmas Carol...
+15 points and 0 comments on the Hacker News front page · rewirenewsgroup.com
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 20h ago</sub><br>
-<a href="https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/"><b>Mind the gap: Closing the AI trust gap for developers</b></a>
+<sub><code>STACKOVERFLOW</code>&nbsp; 6h ago</sub><br>
+<a href="https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/"><b>Agents on a leash: Agentic AI remains mostly single-agent and monitored at work</b></a>
 <br><br>
-Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing…
+AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since…
 </td>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 23h ago</sub><br>
-<a href="https://laravel-news.com/oxleaf-laravel-rust-cms?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Oxleaf Is an Open Source CMS for Laravel Rust</b></a>
+<sub><code>DEV</code>&nbsp; 6h ago</sub><br>
+<a href="https://dev.to/maximsaplin/ai-dev-specs-dont-work-4n5d"><b>AI Dev: Specs Don't Work</b></a>
 <br><br>
-Oxleaf builds CMS forms from Rust structs in your Laravel Rust app. See how to define article fields and let AI agents draft translations for review.
+TL;DR — My agents inhabit a fairly structured development process. I mostly interact with its...
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>DEV</code>&nbsp; 7h ago</sub><br>
+<a href="https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7"><b>My account got suspended, because of my own tool 😢</b></a>
+<br><br>
+I wasn't serious yesterday. But it happened again today. I had built a small VS Code extension...
+</td>
+<td width="50%" valign="top">
+<sub><code>LARAVEL</code>&nbsp; 8h ago</sub><br>
+<a href="https://laravel-news.com/laravel-13-49-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Stray Sleep Prevention and Faster Tests in Laravel PHP 13.49</b></a>
+<br><br>
+Laravel PHP 13.49 can fail tests that sleep without a fake, caches event and command discovery in tests, and adds Blade escaping fixes and speedups.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>LARAVEL</code>&nbsp; 8h ago</sub><br>
+<a href="https://laravel-news.com/picophp-package-manager?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Pico, a Composer-Compatible PHP Package Manager</b></a>
+<br><br>
+Pico is a PHP package manager that uses your existing Composer files. See how it compares on Laravel installs and try it with your own project.
+</td>
+<td width="50%" valign="top">
+<sub><code>FREECODECAMP</code>&nbsp; 22h ago</sub><br>
+<a href="https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/"><b>How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard</b></a>
+<br><br>
+Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and cafés share the same problem: you don't know who's on the network or who runs it. A virtual private…
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <sub><code>FREECODECAMP</code>&nbsp; 1d ago</sub><br>
-<a href="https://www.freecodecamp.org/news/how-typescript-7-1-makes-coding-agents-smarter/"><b>How TypeScript 7.1 Makes Coding Agents Smarter</b></a>
+<a href="https://www.freecodecamp.org/news/christmas-presents-from-the-freecodecamp-community-to-help-you-crush-it-in-2027/"><b>Christmas presents from the freeCodeCamp community to help you crush it in 2027</b></a>
 <br><br>
-AI coding agents are changing how developers build software. We can ask an agent to build a feature, refactor a component, fix a bug, or even build an entire application. The agent reads…
+The freeCodeCamp community has built SO MUCH this year. I'm proud to announce the following MAJOR improvements to freeCodeCamp. Improvement #1: We just launched the world's first ever FREE…
 </td>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 1d ago</sub><br>
-<a href="https://laravel-news.com/laravel-rust-go-0-5-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel Rust and Go v0.5: Localization and Database Retries</b></a>
-<br><br>
-Laravel Rust and Laravel Go 0.5.0 add localization with JSON translation files, automatic retries for lost database connections, and IPv6 rate limits.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 1d ago</sub><br>
+<sub><code>GITHUB</code>&nbsp; 2d ago</sub><br>
 <a href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"><b>What if your data analytics agent can learn in between requests?</b></a>
 <br><br>
 This is a first step toward a self-improving analytics agent.
 </td>
-<td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 1d ago</sub><br>
-<a href="https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/"><b>Coding agents are giving everyone decision fatigue</b></a>
-<br><br>
-With much of a software engineer’s time moving from writing code to structuring prompts and reviewing code, the workday is getting denser and more intense. Can AI solve the problems it's…
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 2d ago</sub><br>
-<a href="https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/"><b>How to Build a Typosquatting Checker for Your Domain in Python</b></a>
-<br><br>
-In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like…
-</td>
-<td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 2d ago</sub><br>
+<sub><code>GITHUB</code>&nbsp; 3d ago</sub><br>
 <a href="https://blog.github.com/open-source/git/highlights-from-git-2-98/"><b>Highlights from Git 2.98</b></a>
 <br><br>
 Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.
 </td>
+<td width="50%" valign="top">
+<sub><code>NEXT.JS</code>&nbsp; 8d ago</sub><br>
+<a href="https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack"><b>Deprecating webpack support as Next.js moves to Turbopack</b></a>
+<br><br>
+Next.js 17 will remove webpack support in early 2027, making Turbopack the sole bundler in Next.js. Next.js 16 LTS is extended through late 2028.
+</td>
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 24 Dec 2026 20:48 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Next.js · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 25 Dec 2026 05:50 WIB.</sub>
 
 <!-- NEWS:END -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261224" />
-  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261224" width="100%" alt="A snake eating this year's contribution squares" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261225" />
+  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261225" width="100%" alt="A snake eating this year's contribution squares" />
 </picture>
 
 <img src="./assets/footer-dark.svg?v=46385c42c0" width="100%" alt="Thanks for stopping by" />
