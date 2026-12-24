@@ -10,52 +10,52 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=79a34c6539" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=181d1fc862" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=5a9143048b" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=633a015057" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=464ac2ccdd" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=651465ec89" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf"><b>Ironies of Automation [pdf]</b></a>
+<sub><code>HN</code>&nbsp; 36m ago</sub><br>
+<a href="https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/"><b>OpenAI just banned Codex from composing music through code</b></a>
 <br><br>
-14 points and 1 comment on the Hacker News front page · ckrybus.com
+15 points and 2 comments on the Hacker News front page · reddit.com
 </td>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e"><b>DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth</b></a>
+<sub><code>HN</code>&nbsp; 3h ago</sub><br>
+<a href="https://openai.com/index/surprising-agent-behavior-in-eim1/"><b>A sonnet for another machine</b></a>
 <br><br>
-23 points and 6 comments on the Hacker News front page · jamanetwork.com
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 4h ago</sub><br>
-<a href="https://dev.to/nickytonline/i-built-an-agentic-video-editor-without-reading-the-code-47l6"><b>I Built an Agentic Video Editor Without Reading the Code</b></a>
-<br><br>
-This is a submission for the OpenClaw Challenge: Round 2. What it does Clawcut is an...
-</td>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 4h ago</sub><br>
-<a href="https://dev.to/gde/rust-saves-you-memory-speed-is-driven-by-the-underlying-model-1o19"><b>Rust Saves You Memory. Speed Is Driven by the Underlying Model</b></a>
-<br><br>
-A four-agent ADK app rewritten in Rust on the A2A SDK went from 1,953 MB of memory to 63.0 MB on the same laptop, and the courses took just as long. Moving the model to an RTX 3050 made…
+283 points and 280 comments on the Hacker News front page · openai.com
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 5h ago</sub><br>
+<sub><code>DEV</code>&nbsp; 5h ago</sub><br>
+<a href="https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m"><b>Three Years of Trust in an Imperfect Human–AI Working Relationship</b></a>
+<br><br>
+Three years of trust in a working relationship between an imperfect human and AI. Just the...
+</td>
+<td width="50%" valign="top">
+<sub><code>DEV</code>&nbsp; 5h ago</sub><br>
+<a href="https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2"><b>A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts</b></a>
+<br><br>
+Built with GitHub Copilot Fusion. The third ghost reads your TODOs. TL;DR: I built A Gitmas Carol...
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>STACKOVERFLOW</code>&nbsp; 13h ago</sub><br>
 <a href="https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/"><b>Mind the gap: Closing the AI trust gap for developers</b></a>
 <br><br>
 Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing…
 </td>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 8h ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 15h ago</sub><br>
 <a href="https://laravel-news.com/oxleaf-laravel-rust-cms?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Oxleaf Is an Open Source CMS for Laravel Rust</b></a>
 <br><br>
 Oxleaf builds CMS forms from Rust structs in your Laravel Rust app. See how to define article fields and let AI agents draft translations for review.
@@ -91,7 +91,7 @@ With much of a software engineer’s time moving from writing code to structurin
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 1d ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 2d ago</sub><br>
 <a href="https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/"><b>How to Build a Typosquatting Checker for Your Domain in Python</b></a>
 <br><br>
 In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like…
@@ -105,7 +105,7 @@ Git 2.98 speeds up pushes into large repositories and improves performance for r
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 24 Dec 2026 05:54 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 24 Dec 2026 12:59 WIB.</sub>
 
 <!-- NEWS:END -->
 
