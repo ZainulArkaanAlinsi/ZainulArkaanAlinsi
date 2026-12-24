@@ -10,11 +10,11 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=181d1fc862" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=547422092f" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=633a015057" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=5942b5a528" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=651465ec89" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=ea23a1c25d" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
@@ -22,26 +22,26 @@
 <tr>
 <td width="50%" valign="top">
 <sub><code>HN</code>&nbsp; 36m ago</sub><br>
-<a href="https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/"><b>OpenAI just banned Codex from composing music through code</b></a>
+<a href="https://github.com/guilt/buse"><b>Show HN: BUSE – Block Devices in Userspace</b></a>
 <br><br>
-15 points and 2 comments on the Hacker News front page · reddit.com
+3 points and 0 comments on the Hacker News front page · github.com
 </td>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 3h ago</sub><br>
-<a href="https://openai.com/index/surprising-agent-behavior-in-eim1/"><b>A sonnet for another machine</b></a>
+<sub><code>HN</code>&nbsp; 1h ago</sub><br>
+<a href="https://www.reddit.com/r/codex/s/Tgrc4tzo4a"><b>OpenAI has banned composing music in Codex</b></a>
 <br><br>
-283 points and 280 comments on the Hacker News front page · openai.com
+36 points and 6 comments on the Hacker News front page · reddit.com
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 5h ago</sub><br>
+<sub><code>DEV</code>&nbsp; 12h ago</sub><br>
 <a href="https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m"><b>Three Years of Trust in an Imperfect Human–AI Working Relationship</b></a>
 <br><br>
 Three years of trust in a working relationship between an imperfect human and AI. Just the...
 </td>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 5h ago</sub><br>
+<sub><code>DEV</code>&nbsp; 13h ago</sub><br>
 <a href="https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2"><b>A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts</b></a>
 <br><br>
 Built with GitHub Copilot Fusion. The third ghost reads your TODOs. TL;DR: I built A Gitmas Carol...
@@ -49,13 +49,13 @@ Built with GitHub Copilot Fusion. The third ghost reads your TODOs. TL;DR: I bui
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 13h ago</sub><br>
+<sub><code>STACKOVERFLOW</code>&nbsp; 20h ago</sub><br>
 <a href="https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/"><b>Mind the gap: Closing the AI trust gap for developers</b></a>
 <br><br>
 Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing…
 </td>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 15h ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 23h ago</sub><br>
 <a href="https://laravel-news.com/oxleaf-laravel-rust-cms?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Oxleaf Is an Open Source CMS for Laravel Rust</b></a>
 <br><br>
 Oxleaf builds CMS forms from Rust structs in your Laravel Rust app. See how to define article fields and let AI agents draft translations for review.
@@ -105,7 +105,7 @@ Git 2.98 speeds up pushes into large repositories and improves performance for r
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 24 Dec 2026 12:59 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 24 Dec 2026 20:48 WIB.</sub>
 
 <!-- NEWS:END -->
 
