@@ -10,38 +10,38 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=df15e90779" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=8ac8393202" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=e96690e016" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=131930409b" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=5179d1bedd" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=9ceed18b2e" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 28m ago</sub><br>
-<a href="https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b"><b>Just 56 neurons drive buffer overflow detection in Qwen3-32B</b></a>
+<sub><code>HN</code>&nbsp; 1h ago</sub><br>
+<a href="https://tianxingwu.github.io/pages/WorldFlow/"><b>WorldFlow – Large-scale Text-to-Video Generation in Representation Space</b></a>
 <br><br>
-6 points and 0 comments on the Hacker News front page · lesswrong.com
+8 points and 2 comments on the Hacker News front page · tianxingwu.github.io
 </td>
 <td width="50%" valign="top">
 <sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://ukpirateradio.co.uk/"><b>UK Pirate Radio – Archive of British pirate radio stations</b></a>
+<a href="https://jeremycai.com/writing/new-model-decay"><b>New Model Decay</b></a>
 <br><br>
-46 points and 2 comments on the Hacker News front page · ukpirateradio.co.uk
+17 points and 14 comments on the Hacker News front page · jeremycai.com
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 8h ago</sub><br>
-<a href="https://dev.to/daniel_ng/my-coding-agent-knew-its-code-was-wrong-it-just-didnt-tell-me--2j7d"><b>My coding agent knew its code was wrong. It just didn't tell me ;)</b></a>
+<sub><code>DEV</code>&nbsp; 4h ago</sub><br>
+<a href="https://dev.to/gde/build-a-rust-gpu-driver-and-serve-gemma-4-on-an-rtx-3050-step-by-step-3nbh"><b>Build a Rust GPU Driver and Serve Gemma 4 on an RTX 3050, Step by Step</b></a>
 <br><br>
-This is a submission for the Sentry Agent Tracing Challenge What I Built You know that...
+Build nvdriver, a clean-room Rust kernel driver for NVIDIA GPUs, load it on an 8 GB RTX 3050 beside NVIDIA's own 580 libraries, and serve Gemma 4 E2B on it with llama.cpp.
 </td>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 8h ago</sub><br>
+<sub><code>DEV</code>&nbsp; 16h ago</sub><br>
 <a href="https://dev.to/kakeroth/i-counted-every-loading-screen-in-a-2009-ps2-game-124-loads-in-under-5-hours-dm0"><b>I counted every loading screen in a 2009 PS2 game: 124 loads in under 5 hours</b></a>
 <br><br>
 Seven minutes into Hanuman: Boy Warrior, a PS2 game Sony released in India in 2009, I said this into...
@@ -63,7 +63,7 @@ Sleep::preventStraySleeping() makes Laravel PHP tests throw when code sleeps wit
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 1d ago</sub><br>
+<sub><code>STACKOVERFLOW</code>&nbsp; 2d ago</sub><br>
 <a href="https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/"><b>A Markdown file isn’t a guardrail</b></a>
 <br><br>
 Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.
@@ -83,7 +83,7 @@ Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, abou
 Laravel PHP 13.49 can fail tests that sleep without a fake, caches event and command discovery in tests, and adds Blade escaping fixes and speedups.
 </td>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 2d ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 3d ago</sub><br>
 <a href="https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/"><b>How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard</b></a>
 <br><br>
 Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and cafés share the same problem: you don't know who's on the network or who runs it. A virtual private…
@@ -105,7 +105,7 @@ Git 2.98 speeds up pushes into large repositories and improves performance for r
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 27 Dec 2026 04:46 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 27 Dec 2026 12:40 WIB.</sub>
 
 <!-- NEWS:END -->
 
