@@ -10,41 +10,41 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=8ac8393202" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=be84acfba9" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=131930409b" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=c1011dc10d" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=9ceed18b2e" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=b386b37eba" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://tianxingwu.github.io/pages/WorldFlow/"><b>WorldFlow – Large-scale Text-to-Video Generation in Representation Space</b></a>
+<sub><code>HN</code>&nbsp; 29m ago</sub><br>
+<a href="https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/"><b>Managers, here's why you should still hire human engineers</b></a>
 <br><br>
-8 points and 2 comments on the Hacker News front page · tianxingwu.github.io
+8 points and 0 comments on the Hacker News front page · seangoedecke.com
 </td>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://jeremycai.com/writing/new-model-decay"><b>New Model Decay</b></a>
+<sub><code>DEV</code>&nbsp; 51m ago</sub><br>
+<a href="https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48"><b>My AI Wrote a Tutorial. I Trashed It and Started Over.</b></a>
 <br><br>
-17 points and 14 comments on the Hacker News front page · jeremycai.com
+A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it...
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 4h ago</sub><br>
-<a href="https://dev.to/gde/build-a-rust-gpu-driver-and-serve-gemma-4-on-an-rtx-3050-step-by-step-3nbh"><b>Build a Rust GPU Driver and Serve Gemma 4 on an RTX 3050, Step by Step</b></a>
+<sub><code>DEV</code>&nbsp; 52m ago</sub><br>
+<a href="https://dev.to/necoz/portfolio-museum-night-4jhp"><b>Portfolio Museum Night 🌙🏛️</b></a>
 <br><br>
-Build nvdriver, a clean-room Rust kernel driver for NVIDIA GPUs, load it on an 8 GB RTX 3050 beside NVIDIA's own 580 libraries, and serve Gemma 4 E2B on it with llama.cpp.
+Welcome, everyone!! 😻 A museum that only opens at night. But this isn't an ordinary museum. It's a...
 </td>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 16h ago</sub><br>
-<a href="https://dev.to/kakeroth/i-counted-every-loading-screen-in-a-2009-ps2-game-124-loads-in-under-5-hours-dm0"><b>I counted every loading screen in a 2009 PS2 game: 124 loads in under 5 hours</b></a>
+<sub><code>HN</code>&nbsp; 2h ago</sub><br>
+<a href="https://eprint.iacr.org/2026/3595"><b>New Collision Attacks on SHA-512 (37- and 38-step practical collisions)</b></a>
 <br><br>
-Seven minutes into Hanuman: Boy Warrior, a PS2 game Sony released in India in 2009, I said this into...
+119 points and 32 comments on the Hacker News front page · eprint.iacr.org
 </td>
 </tr>
 <tr>
@@ -105,7 +105,7 @@ Git 2.98 speeds up pushes into large repositories and improves performance for r
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 27 Dec 2026 12:40 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 27 Dec 2026 20:11 WIB.</sub>
 
 <!-- NEWS:END -->
 
