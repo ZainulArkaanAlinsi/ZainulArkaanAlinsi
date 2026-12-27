@@ -10,52 +10,52 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=be84acfba9" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=87b5d8bbc0" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=c1011dc10d" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=a8ba0d4198" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=b386b37eba" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=5f32611c5d" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 29m ago</sub><br>
-<a href="https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/"><b>Managers, here's why you should still hire human engineers</b></a>
+<sub><code>HN</code>&nbsp; 2h ago</sub><br>
+<a href="https://www.keyspace.blog/p/the-anime-girl-protecting-websites"><b>The anime girl blocking bots from websites</b></a>
 <br><br>
-8 points and 0 comments on the Hacker News front page · seangoedecke.com
-</td>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 51m ago</sub><br>
-<a href="https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48"><b>My AI Wrote a Tutorial. I Trashed It and Started Over.</b></a>
-<br><br>
-A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it...
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 52m ago</sub><br>
-<a href="https://dev.to/necoz/portfolio-museum-night-4jhp"><b>Portfolio Museum Night 🌙🏛️</b></a>
-<br><br>
-Welcome, everyone!! 😻 A museum that only opens at night. But this isn't an ordinary museum. It's a...
+62 points and 78 comments on the Hacker News front page · keyspace.blog
 </td>
 <td width="50%" valign="top">
 <sub><code>HN</code>&nbsp; 2h ago</sub><br>
-<a href="https://eprint.iacr.org/2026/3595"><b>New Collision Attacks on SHA-512 (37- and 38-step practical collisions)</b></a>
+<a href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"><b>AI debt insurance cost surges to record level</b></a>
 <br><br>
-119 points and 32 comments on the Hacker News front page · eprint.iacr.org
+97 points and 42 comments on the Hacker News front page · ft.com
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 1d ago</sub><br>
+<sub><code>DEV</code>&nbsp; 6h ago</sub><br>
+<a href="https://dev.to/hemapriya_kanagala/dev-pet-corner-12-show-us-your-pets-12p"><b>🐾 DEV Pet Corner #12: Show Us Your Pets!</b></a>
+<br><br>
+TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...
+</td>
+<td width="50%" valign="top">
+<sub><code>DEV</code>&nbsp; 6h ago</sub><br>
+<a href="https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675"><b>DEV.to feels human, while LinkedIn feels like a robot town.</b></a>
+<br><br>
+Yet, I am pretty sure DEV.to has far more bots (at least, you come across bots more often). I was...
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>STACKOVERFLOW</code>&nbsp; 2d ago</sub><br>
 <a href="https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/"><b>AI is becoming a second brain at the expense of your first one</b></a>
 <br><br>
 The risk isn’t just that we’ll get lazy and become lousy at critical thinking; the risk is that we’ll outsource our judgement and lose the ability to make qualitative, moral, and…
 </td>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 1d ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 2d ago</sub><br>
 <a href="https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Prevent Stray Sleeps in Laravel PHP Tests</b></a>
 <br><br>
 Sleep::preventStraySleeping() makes Laravel PHP tests throw when code sleeps without a fake, so retries, locks, and login checks stop slowing your suite.
@@ -69,7 +69,7 @@ Sleep::preventStraySleeping() makes Laravel PHP tests throw when code sleeps wit
 Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.
 </td>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 2d ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 3d ago</sub><br>
 <a href="https://www.freecodecamp.org/news/freecodecamp-s-top-open-source-contributors-of-2026/"><b>freeCodeCamp's Top Open Source Contributors of 2026</b></a>
 <br><br>
 2026 has been a super productive year for the global freeCodeCamp community. As we enter our 13th year as a community, we’re firing on all cylinders. We're getting more done than ever so we…
@@ -77,7 +77,7 @@ Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, abou
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 2d ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 3d ago</sub><br>
 <a href="https://laravel-news.com/laravel-13-49-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Stray Sleep Prevention and Faster Tests in Laravel PHP 13.49</b></a>
 <br><br>
 Laravel PHP 13.49 can fail tests that sleep without a fake, caches event and command discovery in tests, and adds Blade escaping fixes and speedups.
@@ -91,13 +91,13 @@ Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports,
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 4d ago</sub><br>
+<sub><code>GITHUB</code>&nbsp; 5d ago</sub><br>
 <a href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"><b>What if your data analytics agent can learn in between requests?</b></a>
 <br><br>
 This is a first step toward a self-improving analytics agent.
 </td>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 5d ago</sub><br>
+<sub><code>GITHUB</code>&nbsp; 6d ago</sub><br>
 <a href="https://blog.github.com/open-source/git/highlights-from-git-2-98/"><b>Highlights from Git 2.98</b></a>
 <br><br>
 Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.
@@ -105,13 +105,13 @@ Git 2.98 speeds up pushes into large repositories and improves performance for r
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 27 Dec 2026 20:11 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 28 Dec 2026 05:14 WIB.</sub>
 
 <!-- NEWS:END -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261227" />
-  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261227" width="100%" alt="A snake eating this year's contribution squares" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261228" />
+  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261228" width="100%" alt="A snake eating this year's contribution squares" />
 </picture>
 
 <img src="./assets/footer-dark.svg?v=46385c42c0" width="100%" alt="Thanks for stopping by" />
