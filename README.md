@@ -10,66 +10,80 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=db7b588ed9" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=4237df2e0c" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=153264d41d" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=7cd6e28c99" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=7502d1e7bc" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=1237a51a06" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html"><b>FM Radio Cartridge for Game Boy</b></a>
+<sub><code>HN</code>&nbsp; 31m ago</sub><br>
+<a href="https://news.ycombinator.com/item?id=51095001"><b>Show HN: Domegle – A decentralized, open-source Omegle alternative</b></a>
 <br><br>
-20 points and 1 comment on the Hacker News front page · epbarger.github.io
+I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network. After Omegle shut down, many alternatives added accounts…
 </td>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 2h ago</sub><br>
-<a href="https://it.arizona.edu/incident"><b>University of Arizona Systems Down After Cybersecurity Incident</b></a>
+<sub><code>HN</code>&nbsp; 41m ago</sub><br>
+<a href="https://moritz.so/thoughts/hollywood-might-be-doomed/"><b>Hollywood Might Be Doomed</b></a>
 <br><br>
-43 points and 2 comments on the Hacker News front page · it.arizona.edu
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 14h ago</sub><br>
-<a href="https://dev.to/hemapriya_kanagala/dev-pet-corner-12-show-us-your-pets-12p"><b>🐾 DEV Pet Corner #12: Show Us Your Pets!</b></a>
-<br><br>
-TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...
-</td>
-<td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 14h ago</sub><br>
-<a href="https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675"><b>DEV.to feels human, while LinkedIn feels like a robot town.</b></a>
-<br><br>
-Yet, I am pretty sure DEV.to has far more bots (at least, you come across bots more often). I was...
+5 points and 2 comments on the Hacker News front page · moritz.so
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 2d ago</sub><br>
+<sub><code>DEV</code>&nbsp; 5h ago</sub><br>
+<a href="https://dev.to/gde/inside-google-antigravitys-google-cloud-plugin-17-official-skills-that-turn-ai-coding-agents-into-gpm"><b>Inside Google Antigravity's Google Cloud Plugin: 17 Official Skills That Turn AI Coding Agents…</b></a>
+<br><br>
+A deep engineering breakdown of all 17 skills inside Google Antigravity's Google Cloud plugin: Starter Tier onboarding, independent Firestore rules auditing, PostgreSQL, Maps, Workspace…
+</td>
+<td width="50%" valign="top">
+<sub><code>GITHUB</code>&nbsp; 6h ago</sub><br>
+<a href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"><b>Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</b></a>
+<br><br>
+When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system…
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>STACKOVERFLOW</code>&nbsp; 7h ago</sub><br>
+<a href="https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/"><b>Is that allowed? Authentication and authorization in Model Context Protocol</b></a>
+<br><br>
+Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works.
+</td>
+<td width="50%" valign="top">
+<sub><code>LARAVEL</code>&nbsp; 8h ago</sub><br>
+<a href="https://laravel-news.com/laravel-cache-events-commands-tests?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Cache Event and Command Discovery in Laravel PHP Tests</b></a>
+<br><br>
+The WithCachedEvents and WithCachedCommands traits stop Laravel PHP tests from scanning listener and command directories for every test in the suite.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>DEV</code>&nbsp; 12h ago</sub><br>
+<a href="https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7"><b>Trying to Get Hired While AI Writes the Code?</b></a>
+<br><br>
+Hi friends! 👋 If you're trying to land your first developer job right now, or you're wondering if...
+</td>
+<td width="50%" valign="top">
+<sub><code>STACKOVERFLOW</code>&nbsp; 3d ago</sub><br>
 <a href="https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/"><b>AI is becoming a second brain at the expense of your first one</b></a>
 <br><br>
 The risk isn’t just that we’ll get lazy and become lousy at critical thinking; the risk is that we’ll outsource our judgement and lose the ability to make qualitative, moral, and…
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 2d ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 3d ago</sub><br>
 <a href="https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Prevent Stray Sleeps in Laravel PHP Tests</b></a>
 <br><br>
 Sleep::preventStraySleeping() makes Laravel PHP tests throw when code sleeps without a fake, so retries, locks, and login checks stop slowing your suite.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 3d ago</sub><br>
-<a href="https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/"><b>A Markdown file isn’t a guardrail</b></a>
-<br><br>
-Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.
-</td>
-<td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 3d ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 4d ago</sub><br>
 <a href="https://www.freecodecamp.org/news/freecodecamp-s-top-open-source-contributors-of-2026/"><b>freeCodeCamp's Top Open Source Contributors of 2026</b></a>
 <br><br>
 2026 has been a super productive year for the global freeCodeCamp community. As we enter our 13th year as a community, we’re firing on all cylinders. We're getting more done than ever so we…
@@ -77,41 +91,27 @@ Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, abou
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 3d ago</sub><br>
-<a href="https://laravel-news.com/laravel-13-49-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Stray Sleep Prevention and Faster Tests in Laravel PHP 13.49</b></a>
-<br><br>
-Laravel PHP 13.49 can fail tests that sleep without a fake, caches event and command discovery in tests, and adds Blade escaping fixes and speedups.
-</td>
-<td width="50%" valign="top">
 <sub><code>FREECODECAMP</code>&nbsp; 4d ago</sub><br>
 <a href="https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/"><b>How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard</b></a>
 <br><br>
 Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and cafés share the same problem: you don't know who's on the network or who runs it. A virtual private…
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 5d ago</sub><br>
+<sub><code>GITHUB</code>&nbsp; 6d ago</sub><br>
 <a href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"><b>What if your data analytics agent can learn in between requests?</b></a>
 <br><br>
 This is a first step toward a self-improving analytics agent.
 </td>
-<td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 6d ago</sub><br>
-<a href="https://blog.github.com/open-source/git/highlights-from-git-2-98/"><b>Highlights from Git 2.98</b></a>
-<br><br>
-Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.
-</td>
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 28 Dec 2026 13:23 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 29 Dec 2026 05:24 WIB.</sub>
 
 <!-- NEWS:END -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261228" />
-  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261228" width="100%" alt="A snake eating this year's contribution squares" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake-dark.svg?v=20261229" />
+  <img src="https://raw.githubusercontent.com/ZainulArkaanAlinsi/ZainulArkaanAlinsi/output/github-snake.svg?v=20261229" width="100%" alt="A snake eating this year's contribution squares" />
 </picture>
 
 <img src="./assets/footer-dark.svg?v=46385c42c0" width="100%" alt="Thanks for stopping by" />
