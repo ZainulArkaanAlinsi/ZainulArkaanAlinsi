@@ -10,38 +10,38 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=87b5d8bbc0" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=db7b588ed9" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=a8ba0d4198" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=153264d41d" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=5f32611c5d" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=7502d1e7bc" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 2h ago</sub><br>
-<a href="https://www.keyspace.blog/p/the-anime-girl-protecting-websites"><b>The anime girl blocking bots from websites</b></a>
+<sub><code>HN</code>&nbsp; 1h ago</sub><br>
+<a href="https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html"><b>FM Radio Cartridge for Game Boy</b></a>
 <br><br>
-62 points and 78 comments on the Hacker News front page · keyspace.blog
+20 points and 1 comment on the Hacker News front page · epbarger.github.io
 </td>
 <td width="50%" valign="top">
 <sub><code>HN</code>&nbsp; 2h ago</sub><br>
-<a href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"><b>AI debt insurance cost surges to record level</b></a>
+<a href="https://it.arizona.edu/incident"><b>University of Arizona Systems Down After Cybersecurity Incident</b></a>
 <br><br>
-97 points and 42 comments on the Hacker News front page · ft.com
+43 points and 2 comments on the Hacker News front page · it.arizona.edu
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 6h ago</sub><br>
+<sub><code>DEV</code>&nbsp; 14h ago</sub><br>
 <a href="https://dev.to/hemapriya_kanagala/dev-pet-corner-12-show-us-your-pets-12p"><b>🐾 DEV Pet Corner #12: Show Us Your Pets!</b></a>
 <br><br>
 TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...
 </td>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 6h ago</sub><br>
+<sub><code>DEV</code>&nbsp; 14h ago</sub><br>
 <a href="https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675"><b>DEV.to feels human, while LinkedIn feels like a robot town.</b></a>
 <br><br>
 Yet, I am pretty sure DEV.to has far more bots (at least, you come across bots more often). I was...
@@ -63,7 +63,7 @@ Sleep::preventStraySleeping() makes Laravel PHP tests throw when code sleeps wit
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 2d ago</sub><br>
+<sub><code>STACKOVERFLOW</code>&nbsp; 3d ago</sub><br>
 <a href="https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/"><b>A Markdown file isn’t a guardrail</b></a>
 <br><br>
 Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.
@@ -83,7 +83,7 @@ Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, abou
 Laravel PHP 13.49 can fail tests that sleep without a fake, caches event and command discovery in tests, and adds Blade escaping fixes and speedups.
 </td>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 3d ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 4d ago</sub><br>
 <a href="https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/"><b>How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard</b></a>
 <br><br>
 Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and cafés share the same problem: you don't know who's on the network or who runs it. A virtual private…
@@ -105,7 +105,7 @@ Git 2.98 speeds up pushes into large repositories and improves performance for r
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 28 Dec 2026 05:14 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 28 Dec 2026 13:23 WIB.</sub>
 
 <!-- NEWS:END -->
 
