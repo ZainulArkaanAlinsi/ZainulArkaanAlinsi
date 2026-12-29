@@ -10,69 +10,69 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=4237df2e0c" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=be870c36c8" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=7cd6e28c99" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=36825c2673" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=1237a51a06" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=18f2573ec8" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 31m ago</sub><br>
-<a href="https://news.ycombinator.com/item?id=51095001"><b>Show HN: Domegle – A decentralized, open-source Omegle alternative</b></a>
+<sub><code>HN</code>&nbsp; 1h ago</sub><br>
+<a href="https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/"><b>AI Is Making Everything Sound the Same</b></a>
 <br><br>
-I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network. After Omegle shut down, many alternatives added accounts…
+35 points and 9 comments on the Hacker News front page · thereader.mitpress.mit.edu
 </td>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 41m ago</sub><br>
-<a href="https://moritz.so/thoughts/hollywood-might-be-doomed/"><b>Hollywood Might Be Doomed</b></a>
+<sub><code>STACKOVERFLOW</code>&nbsp; 1h ago</sub><br>
+<a href="https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/"><b>What about Bob? The coding agent with governance baked in</b></a>
 <br><br>
-5 points and 2 comments on the Hacker News front page · moritz.so
+Ryan chats with Neel Sundaresan, GM of AI and Automation at IBM, about building enterprise-ready coding agents like Bob 2.0 with security and governance baked in from day one.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 5h ago</sub><br>
-<a href="https://dev.to/gde/inside-google-antigravitys-google-cloud-plugin-17-official-skills-that-turn-ai-coding-agents-into-gpm"><b>Inside Google Antigravity's Google Cloud Plugin: 17 Official Skills That Turn AI Coding Agents…</b></a>
+<sub><code>HN</code>&nbsp; 1h ago</sub><br>
+<a href="https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123"><b>rm -rf /usr (2011)</b></a>
 <br><br>
-A deep engineering breakdown of all 17 skills inside Google Antigravity's Google Cloud plugin: Starter Tier onboarding, independent Firestore rules auditing, PostgreSQL, Maps, Workspace…
+43 points and 6 comments on the Hacker News front page · github.com
 </td>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 6h ago</sub><br>
+<sub><code>DEV</code>&nbsp; 2h ago</sub><br>
+<a href="https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7"><b>DEV Gave Me a One Year Badge. I Made Some for You.</b></a>
+<br><br>
+A thank you to the people in my comments, and to DEV for creating this space. Also, one bot. TL;DR:...
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>GITHUB</code>&nbsp; 15h ago</sub><br>
 <a href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"><b>Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</b></a>
 <br><br>
 When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system…
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 7h ago</sub><br>
+<sub><code>STACKOVERFLOW</code>&nbsp; 16h ago</sub><br>
 <a href="https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/"><b>Is that allowed? Authentication and authorization in Model Context Protocol</b></a>
 <br><br>
 Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works.
 </td>
-<td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 8h ago</sub><br>
-<a href="https://laravel-news.com/laravel-cache-events-commands-tests?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Cache Event and Command Discovery in Laravel PHP Tests</b></a>
-<br><br>
-The WithCachedEvents and WithCachedCommands traits stop Laravel PHP tests from scanning listener and command directories for every test in the suite.
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 12h ago</sub><br>
-<a href="https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7"><b>Trying to Get Hired While AI Writes the Code?</b></a>
+<sub><code>DEV</code>&nbsp; 17h ago</sub><br>
+<a href="https://dev.to/codenameone/hand-out-a-link-approve-your-beta-testers-later-2m88"><b>Hand Out a Link, Approve Your Beta Testers Later</b></a>
 <br><br>
-Hi friends! 👋 If you're trying to land your first developer job right now, or you're wondering if...
+Recruiting beta testers for TestFlight and Google Play means collecting email addresses by hand and typing them into two consoles. Codename One now gives every app a signup link. Testers…
 </td>
 <td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 3d ago</sub><br>
-<a href="https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/"><b>AI is becoming a second brain at the expense of your first one</b></a>
+<sub><code>LARAVEL</code>&nbsp; 17h ago</sub><br>
+<a href="https://laravel-news.com/laravel-cache-events-commands-tests?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Cache Event and Command Discovery in Laravel PHP Tests</b></a>
 <br><br>
-The risk isn’t just that we’ll get lazy and become lousy at critical thinking; the risk is that we’ll outsource our judgement and lose the ability to make qualitative, moral, and…
+The WithCachedEvents and WithCachedCommands traits stop Laravel PHP tests from scanning listener and command directories for every test in the suite.
 </td>
 </tr>
 <tr>
@@ -91,7 +91,7 @@ Sleep::preventStraySleeping() makes Laravel PHP tests throw when code sleeps wit
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>FREECODECAMP</code>&nbsp; 4d ago</sub><br>
+<sub><code>FREECODECAMP</code>&nbsp; 5d ago</sub><br>
 <a href="https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/"><b>How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard</b></a>
 <br><br>
 Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and cafés share the same problem: you don't know who's on the network or who runs it. A virtual private…
@@ -105,7 +105,7 @@ This is a first step toward a self-improving analytics agent.
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 29 Dec 2026 05:24 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 29 Dec 2026 14:01 WIB.</sub>
 
 <!-- NEWS:END -->
 
