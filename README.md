@@ -10,52 +10,52 @@
 
 <img src="./assets/stack-dark.svg?v=0ef797a3f1" width="100%" alt="Tech stack — languages: PHP, TypeScript, JavaScript, Dart, Java, HTML5, CSS. Frameworks: Laravel, Next.js, React, Vue, Tailwind, Alpine, Flutter, Node.js. Tools: MySQL, SQLite, Firebase, Vercel, Git, GitHub, Figma, Postman." />
 
-<img src="./assets/activity-dark.svg?v=4c7b8f25e9" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
+<img src="./assets/activity-dark.svg?v=936275a132" width="100%" alt="Contributions — total, last twelve months, current and longest streak, best day, and a dithered map of the past year." />
 
-<img src="./assets/commits-dark.svg?v=a32615f8b3" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
+<img src="./assets/commits-dark.svg?v=75bf545d16" width="100%" alt="Commit log — the latest pushes to public repositories, newest first, refreshed automatically." />
 
-<img src="./assets/news-dark.svg?v=f00c0cedf1" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
+<img src="./assets/news-dark.svg?v=1959eede94" width="100%" alt="Dev news — developer headlines refreshed automatically from public feeds." />
 
 <!-- NEWS:START -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub><code>HN</code>&nbsp; 19m ago</sub><br>
-<a href="https://www.hallattorneys.com/dockets/anthropic"><b>Anthropic Claude Desktop Privacy Class Action Complaint</b></a>
+<sub><code>LARAVEL</code>&nbsp; 36m ago</sub><br>
+<a href="https://laravel-news.com/laravel-opcache-preload?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>OPcache Preloading in Laravel PHP With preload:cache</b></a>
 <br><br>
-28 points and 1 comment on the Hacker News front page · hallattorneys.com
+Laravel PHP 13.50 adds a preload:cache command that writes an OPcache preload file. See how to configure php.ini, update your deploy script, and test it.
 </td>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 1h ago</sub><br>
-<a href="https://dev.to/akhourianmolkumar/2026-the-year-i-found-my-identity-the-year-that-changed-everything-3ee9"><b>2026: The Year I Found My Identity. The Year That Changed Everything. ❤️</b></a>
+<sub><code>HN</code>&nbsp; 41m ago</sub><br>
+<a href="https://ghuntley.com/quine/"><b>9,502 programming languages in one self-reproducing loop</b></a>
 <br><br>
-December 31, 2026. And just like that, another year is coming to an end. Wait... WHAT? Didn't we...
+34 points and 25 comments on the Hacker News front page · ghuntley.com
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <sub><code>HN</code>&nbsp; 1h ago</sub><br>
-<a href="https://declauding.org/"><b>Request Your Claude Data</b></a>
+<a href="https://twitter.com/casper_hansen_/status/2138353458055131327"><b>Kimi 3.2 Flash (332B)</b></a>
 <br><br>
-160 points and 16 comments on the Hacker News front page · declauding.org
+27 points and 4 comments on the Hacker News front page · twitter.com
 </td>
 <td width="50%" valign="top">
-<sub><code>LOBSTERS</code>&nbsp; 3h ago</sub><br>
-<a href="https://blog.cofree.coffee/2026-12-30-multistep-machines/"><b>Multistep Machines</b></a>
+<sub><code>DEV</code>&nbsp; 3h ago</sub><br>
+<a href="https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp"><b>I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather</b></a>
 <br><br>
-I've been working through formalizing the category of Polynomial Functors in Agda. This is a notebook that came out of the work on using the structure on Poly to run Moore machines (and…
+Claude Opus 5.6 dropped, and my feed filled up with 3D scenes. Realistic-looking ones, made with...
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>DEV</code>&nbsp; 10h ago</sub><br>
-<a href="https://dev.to/heraistudio/embracing-the-delulu-in-2027-n7h"><b>Embracing the Delulu in 2027</b></a>
+<sub><code>DEV</code>&nbsp; 6h ago</sub><br>
+<a href="https://dev.to/thethirdcup/coffee-code-and-a-few-thoughts-before-2027-bia"><b>Coffee, Code, and a Few Thoughts Before 2027 ☕</b></a>
 <br><br>
-&quot;Jen, are you out of your mind??&quot; Most of the time, the answer to that is &quot;yes, yes I am.&quot; In this,...
+I'm sitting in a café, drinking my coffee and thinking about the past twelve months. 2026 went by...
 </td>
 <td width="50%" valign="top">
-<sub><code>GITHUB</code>&nbsp; 14h ago</sub><br>
+<sub><code>GITHUB</code>&nbsp; 22h ago</sub><br>
 <a href="https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"><b>Coding agents, automation, and Git under the hood: Top blog posts of 2026</b></a>
 <br><br>
 Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.
@@ -63,13 +63,13 @@ Revisit the stories GitHub Blog readers turned to for building with agents and a
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub><code>STACKOVERFLOW</code>&nbsp; 15h ago</sub><br>
+<sub><code>STACKOVERFLOW</code>&nbsp; 23h ago</sub><br>
 <a href="https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/"><b>Building shared coding guidelines for AI (and people too)</b></a>
 <br><br>
 Coding guidelines and standards for agents need to be a little different—more explicit, demonstrative of patterns, and obvious.
 </td>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 16h ago</sub><br>
+<sub><code>LARAVEL</code>&nbsp; 1d ago</sub><br>
 <a href="https://laravel-news.com/laravel-13-50-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>OPcache Preloading and bootConsole() in Laravel PHP 13.50</b></a>
 <br><br>
 Laravel PHP 13.50 adds a command to generate an OPcache preload file, a bootConsole() method for service providers, and faster Postgres test suites.
@@ -83,29 +83,29 @@ Laravel PHP 13.50 adds a command to generate an OPcache preload file, a bootCons
 The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.
 </td>
 <td width="50%" valign="top">
-<sub><code>LARAVEL</code>&nbsp; 1d ago</sub><br>
-<a href="https://laravel-news.com/livewire-rce-vulnerability?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Livewire 4.4.14 Fixes Critical Remote Code Execution Bug</b></a>
-<br><br>
-Livewire 4.4.14 patches a critical remote code execution vulnerability in paginated components. See which versions are affected and how to update.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <sub><code>STACKOVERFLOW</code>&nbsp; 1d ago</sub><br>
 <a href="https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/"><b>The results of the 2026 Developer Survey are here!</b></a>
 <br><br>
 Below, we’ll highlight some of the results we found interesting about what's going in the life of technologists, their technologies, AI usage, and more.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <sub><code>FREECODECAMP</code>&nbsp; 6d ago</sub><br>
 <a href="https://www.freecodecamp.org/news/freecodecamp-s-top-open-source-contributors-of-2026/"><b>freeCodeCamp's Top Open Source Contributors of 2026</b></a>
 <br><br>
 2026 has been a super productive year for the global freeCodeCamp community. As we enter our 13th year as a community, we’re firing on all cylinders. We're getting more done than ever so we…
 </td>
+<td width="50%" valign="top">
+<sub><code>FREECODECAMP</code>&nbsp; 7d ago</sub><br>
+<a href="https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/"><b>How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard</b></a>
+<br><br>
+Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and cafés share the same problem: you don't know who's on the network or who runs it. A virtual private…
+</td>
 </tr>
 </table>
 
-<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · Lobsters · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 31 Dec 2026 13:15 WIB.</sub>
+<sub>Sources: Hacker News · GitHub Blog · dev.to · Laravel News · freeCodeCamp · Stack Overflow Blog. Refreshed automatically — last run 31 Dec 2026 21:36 WIB.</sub>
 
 <!-- NEWS:END -->
 
